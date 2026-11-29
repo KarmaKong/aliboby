@@ -226,7 +226,7 @@ The route, leg by leg (the two legs are quoted separately, never added):
 **Post 4 — 锂电能力**
 ```
 Class 9 lithium batteries are a core service on this line, not an exception.
-UN 3480 / 3481, industrial BESS, LiFePO4 packs — trailers with fire-retardant partitions to ADR.
+UN 3480 / 3481, industrial BESS, LiFePO4 packs — trailers with fire-retardant partitions to UN packaging standards.
 Requirement: a full 16-section MSDS and UN packaging documents, stated up front.
 
 #LithiumBattery #DangerousGoods #EnergyStorage
