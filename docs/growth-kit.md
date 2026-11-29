@@ -86,9 +86,9 @@ Company size:       << 你提供 >>
 - FA: `ترانزیت تیر چین به ایران — از مرز ووچیا ۲۱ تا ۲۳ روز تا گمرک تهران`
 
 ### 短简介（~160 字符，用于黄页 meta / 目录卡片）
-- EN: `First-hand cross-border TIR road-freight carrier from China consolidation hubs (Yiwu, Shenzhen, Guangzhou) to Tehran West Customs via the Wuqia and Khorgos lines. Currently 21–23 days from the Wuqia crossing, CPT/DAP, weekly departures. Lithium batteries, OOG machinery, FCL/LCL.`
-- ZH: `一手中伊跨境 TIR 卡航庄家。义乌 / 深圳 / 广州集货，走乌恰线或霍尔果斯线，自乌恰口岸起算 21–23 天到德黑兰西关海关。CPT/DAP，每周二五发车。承运锂电、超限大件、整车 / 拼箱。`
-- FA: `حمل‌کنندهٔ دست‌اول ترانزیت تیر از انبارهای چین (ایوو، شنژن، گوانگژو) به گمرک غرب تهران از خطوط ووچیا و خورگوس. از مرز ووچیا ۲۱ تا ۲۳ روز، CPT/DAP، حرکت هفتگی. باتری لیتیومی، بار فوق‌سنگین، کانتینری و خرده‌بار.`
+- EN: `First-hand cross-border TIR road-freight carrier from China consolidation hubs (Yiwu, Shenzhen, Guangzhou) to Tehran West Customs via the Wuqia and Khorgos lines. Currently 21–23 days from the Wuqia crossing, CPT/DAP, weekly departures. Lithium batteries, OOG machinery, full-truckload only.`
+- ZH: `一手中伊跨境 TIR 卡航庄家。义乌 / 深圳 / 广州集货，走乌恰线或霍尔果斯线，自乌恰口岸起算 21–23 天到德黑兰西关海关。CPT/DAP，每周二五发车。承运锂电、超限大件，只接整车（不接拼箱）。`
+- FA: `حمل‌کنندهٔ دست‌اول ترانزیت تیر از انبارهای چین (ایوو، شنژن، گوانگژو) به گمرک غرب تهران از خطوط ووچیا و خورگوس. از مرز ووچیا ۲۱ تا ۲۳ روز، CPT/DAP، حرکت هفتگی. باتری لیتیومی، بار فوق‌سنگین، فقط دربست.`
 
 ### 长简介（~600 字符，用于 LinkedIn About / Crunchbase / Kompass 详情）
 - EN:
@@ -104,7 +104,7 @@ currently 21–23 days from the Wuqia crossing to the bonded warehouse (plus a d
 7 days), on CPT / DAP terms — the consignee's licensed broker clears
 the cargo in Iran's ASYCUDA system against the warehouse entry receipt (Ghabz-e Anbar).
 
-Core services: general FTL and LCL cargo (from 1 CBM / 100 kg), Class 9 lithium batteries
+Core services: general full-truckload (FTL) cargo, Class 9 lithium batteries
 (UN 3480 / 3481), solar and BESS equipment, out-of-gauge machinery on step-frame low-beds, and
 chemical materials with a valid MSDS. Fleet of 45+ owned and contracted 480–540 HP curtainsider tractor-trailers, Beidou-3 + GPS telematics, electronic door seals, and CMR transit insurance up to
 USD 250,000 per trailer. Registered TIR international road-transport operator with dispatch teams
@@ -120,7 +120,7 @@ WhatsApp +86 132 3740 1856.
 ```
 China Iran freight forwarding · TIR trucking · cross-border road freight · Khorgos corridor ·
 Tehran West Customs · Gomrok Gharb · overland transport to Iran · lithium battery logistics ·
-UN3480 UN3481 · out-of-gauge cargo · FCL LCL consolidation · Central Asia transit ·
+UN3480 UN3481 · out-of-gauge cargo · full truckload (FTL) · Central Asia transit ·
 Kazakhstan Turkmenistan transit · CPT DAP customs delivery · 中伊卡航 · 霍尔果斯口岸 ·
 德黑兰海关 · 锂电池出口物流
 ```
@@ -205,7 +205,7 @@ Quote: sales@chinairantrucks.com
 **Post 2 — 班期**
 ```
 Departures this line: every Tuesday and Friday, from the Yiwu and Shenzhen (Pinghu) facilities.
-LCL from 1 CBM or 100 kg. FTL on 13.6 m curtainsiders, 17.5 m low-beds for out-of-gauge.
+Full truckload only — 13.5 m curtainsiders, 17.5 m low-beds for out-of-gauge.
 
 Send origin hub + destination customs + HS code / weight / volume for a rate.
 #Logistics #CrossBorderTrucking #Tehran
@@ -310,7 +310,7 @@ AND (Iran OR Tehran OR "تهران") AND (China OR "import from China")
 **替换文本**（Telegram 频道简介上限 255 字符，以下约 200）：
 
 ```
-حمل جاده‌ای چین→ایران زیر پلمپ TIR. ایوو/شنژن/گوانگژو تا گمرک غرب تهران و مشهد. از مرز ووچیا فعلاً ۲۱ تا ۲۳ روز تا تهران، یک تعویض بار در بخارا. CPT/DAP. کانتینری و خرده‌بار از ۱ متر مکعب. 🌐 chinairantrucks.com
+حمل جاده‌ای چین→ایران زیر پلمپ TIR. ایوو/شنژن/گوانگژو تا گمرک غرب تهران و مشهد. از مرز ووچیا فعلاً ۲۱ تا ۲۳ روز تا تهران، یک تعویض بار در بخارا. CPT/DAP. فقط دربست، بدون خرده‌بار. 🌐 chinairantrucks.com
 ```
 
 这一步**只能你在 Telegram 里改**，我改不了。
@@ -376,10 +376,10 @@ chinairantrucks.com
 کارنه نه زمان حمل را تغییر می‌دهد و نه کرایه را، و معافیت از بازرسی هم نیست.
 ```
 
-**۵ — خرده‌بار**
+**۵ — دربست (بدون خرده‌بار)**
 ```
-کنسول از ۱ متر مکعب یا ۱۰۰ کیلوگرم.
-دربست: تریلر ۱۳٫۶ متری؛ برای بار فوق‌سنگین کمرشکن ۱۷٫۵ متری.
+فقط دربست؛ بدون خرده‌بار و کنسول.
+دربست: تریلر ۱۳٫۵ متری؛ برای بار فوق‌سنگین کمرشکن ۱۷٫۵ متری.
 سقف هر دستگاه: ۸۰ متر مکعب و ۲۲ تن. مازاد جداگانه قیمت می‌خورد.
 ```
 
