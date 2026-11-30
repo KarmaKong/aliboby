@@ -88,8 +88,8 @@ Wuqia line, current ("目前 / currently / معمولاً" — never "guaranteed
 ### 3.6 Cargo
 
 - **General cargo only.** Cargo subject to statutory inspection (法检) without the inspection paperwork is **priced separately** — say "confirm case by case", never a number.
-- Core categories: general FTL / LCL, Class 9 lithium batteries (UN3480 / UN3481, incl. BESS / LiFePO4), solar PV modules · inverters · transformers, out-of-gauge heavy machinery, chemical materials / resins **with a valid 16-section MSDS + UN packaging docs**. Complete vehicles / EVs on a project basis. Auto **parts** are core general cargo.
-- **LCL:** consolidation from **1 CBM or 100 kg**.
+- Core categories: general full-truckload (FTL) cargo — no LCL/groupage, Class 9 lithium batteries (UN3480 / UN3481, incl. BESS / LiFePO4), solar PV modules · inverters · transformers, out-of-gauge heavy machinery, chemical materials / resins **with a valid 16-section MSDS + UN packaging docs**. Complete vehicles / EVs on a project basis. Auto **parts** are core general cargo.
+- **No LCL / groupage.** Full-truckload (FTL) only. The "1 CBM or 100 kg" consolidation minimum is a TIR-line (tirtruckchinairan.com) offering, not CIT.
 
 ### 3.7 Quotation — what is in and what is out
 
