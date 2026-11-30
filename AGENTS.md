@@ -103,7 +103,7 @@ Wuqia line, current ("目前 / currently / معمولاً" — never "guaranteed
 
 ### 3.8 Operator assertions (unchanged, not derived from line data)
 
-- **Fleet (operator-asserted, 2026-09):** 45+ owned and contracted 480–540 HP curtainsider tractor-trailers (13.6 m tilt) to IRU transit spec, plus 17.5 m step-frame low-beds for OOG. On the Central Asia legs the tractor and driver may be a vetted **partner carrier registered in the transit country**. Do not name truck makes/brands and do not inflate the count. Do not claim "no subcontracting" or "100% own fleet".
+- **Fleet (operator-asserted, 2026-09):** 45+ owned and contracted 480–540 HP curtainsider tractor-trailers (13.5 m tilt) to IRU transit spec, plus 17.5 m step-frame low-beds for OOG. On the Central Asia legs the tractor and driver may be a vetted **partner carrier registered in the transit country**. Do not name truck makes/brands and do not inflate the count. Do not claim "no subcontracting" or "100% own fleet".
 - **Telematics:** Beidou-3 + GPS dual-mode, hourly position logs; door e-lock (electronic seal) open/close status.
 - **Licensing / presence:** TIR international road-transport operator; own dispatch coordination at the exit gateway and in Tehran.
 - **TIR — correct framing:** customs seal at origin plus one carnet, which means **fewer** unsealings and transloads across the transit countries — **not none** (see 3.2). TIR does **not** change the transit time and does **not** change the freight rate. Never claim TIR means no inspection or no opening.
