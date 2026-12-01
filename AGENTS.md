@@ -77,7 +77,7 @@ Wuqia line, current ("目前 / currently / معمولاً" — never "guaranteed
 
 ### 3.4 Iran entry and destinations
 
-- **Iran entry:** **Sarakhs 萨拉赫斯 / سرخس** — keep the existing site descriptions of it as the entry / transit gateway. **Lotfabad 洛特法巴德 is an internal fact only** and is not to be added to the site or bot content for now. **Incheboron 因切布伦 is out of canon — delete wherever it appears, with no replacement named.**
+- **Iran entry:** **Sarakhs 萨拉赫斯 / سرخس** — keep the existing site descriptions of it as the entry / transit gateway. **Lotfabad 洛特法巴德 / لطف‌آباد may be named as an Iran entry port （入境口岸，汽运可走）** — never as a clearance port or a sellable destination, and its transit-day figures stay internal-only (see §3.10). (User decision 2026-12-01, overriding the earlier hold.) **Incheboron 因切布伦 is out of canon — delete wherever it appears, with no replacement named.**
 - **Published (sellable) destinations:** **Mashhad Customs 马什哈德** · **Tehran 德黑兰** (Tehran West Customs / Gomrok Gharb / گمرک غرب تهران · Shahriyar · Aprin Dry Port). Border-customs delivery is not offered publicly. Iran customs system: **ASYCUDA**; a warehouse entry receipt (Ghabz-e Anbar / قبض انبار / 海关入库单) is issued to the consignee's broker.
 
 ### 3.5 Load limits
