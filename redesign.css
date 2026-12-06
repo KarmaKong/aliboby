@@ -1486,8 +1486,8 @@ body:has(.home-hero) .site-footer .wordmark {
   content: '';
   position: absolute;
   top: 5px;
-  left: calc(100% / 14);
-  right: calc(100% / 14);
+  left: 0;
+  right: 0;
   height: 2px;
   background: rgba(240, 201, 79, 0.4);
 }
@@ -1498,6 +1498,16 @@ body:has(.home-hero) .site-footer .wordmark {
   min-width: 0;
   padding: 0 12px;
   text-align: center;
+}
+
+.map-stop:first-child {
+  padding-inline-start: 0;
+  text-align: start;
+}
+
+.map-stop:last-child {
+  padding-inline-end: 0;
+  text-align: end;
 }
 
 .map-dot {
@@ -1511,6 +1521,14 @@ body:has(.home-hero) .site-footer .wordmark {
   border-radius: 50%;
   background: var(--signal);
   box-shadow: 0 0 0 2px var(--signal);
+}
+
+.map-stop:first-child .map-dot {
+  margin-inline-start: 0;
+}
+
+.map-stop:last-child .map-dot {
+  margin-inline-end: 0;
 }
 
 .map-stop.map-border .map-dot {
