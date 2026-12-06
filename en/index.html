@@ -41,6 +41,7 @@
 {"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Does chinairantrucks provide DDP door-to-door delivery inside Iran?","acceptedAnswer":{"@type":"Answer","text":"No. We specialize strictly in cross-border linehaul road freight (CPT / DAP terms) from China hubs directly to Tehran West Customs (Gomrok Gharb), Aprin Dry Port, or Shahriyar Customs. On arrival the cargo enters the customs bonded warehouse and your licensed broker handles import duty payment and local collection."}},{"@type":"Question","name":"How long does it take from the Wuqia crossing to Tehran West Customs?","acceptedAnswer":{"@type":"Answer","text":"Counted from the Wuqia border crossing: a direct truck currently takes 21 to 23 calendar days to the Tehran West Customs bonded warehouse and a transshipment truck 26 to 30 days; to Mashhad it is 18 to 21 days direct and 24 to 28 days with transshipment. A direct truck transloads once, at Bukhara; a transshipment truck transloads at Osh and again at Bukhara. The domestic leg from the Yiwu or Shenzhen warehouse to Wuqia is typically within 7 days and is counted separately. Transit time on the Khorgos line is quoted on request. These are current operating ranges, not a guaranteed transit."}},{"@type":"Question","name":"Can you transport UN 3480 standalone lithium-ion batteries by road?","acceptedAnswer":{"@type":"Answer","text":"Yes. TIR road freight permits commercial movement of UN 3480 / 3481 Class 9 lithium batteries, energy storage systems, and industrial raw materials with a valid MSDS and UN packaging documentation. Rules apply per leg: Chinese rules in China, UN packaging rules through Central Asia, Iranian rules inside Iran."}},{"@type":"Question","name":"Do you offer LCL or consolidation?","acceptedAnswer":{"@type":"Answer","text":"No. This lane moves full trailers only (FTL), hub to destination customs under CPT/DAP. For a quote send: origin hub, destination customs, HS code, gross kg, CBM."}}]}
 </script>
 <script src="../js/posthog.js"></script>
+<link rel="stylesheet" href="/redesign.css" />
 </head>
 <body class="en home">
 <a class="skip" href="#main">Skip to content</a>
@@ -68,8 +69,14 @@
   <section class="home-hero hero-cut">
     <div class="hero-inner wrap">
       <div class="hero-copy">
-        <h1>China–Iran TIR road freight, currently <span class="nowrap">21–23 days</span> Wuqia to Tehran Customs</h1>
+        <h1>China–Iran TIR road freight<br>Wuqia to Tehran Customs<br>currently <span class="nowrap">21–23 days</span></h1>
         <p class="hero-tag">Wuqia &amp; Khorgos gateways · one transload at Bukhara · hub-to-customs</p>
+        <ol class="corridor-rail" aria-label="Direct-truck route from China to Iran">
+          <li>China hubs</li>
+          <li>Wuqia</li>
+          <li>Bukhara</li>
+          <li>Tehran Customs</li>
+        </ol>
         <div class="hero-actions">
           <a class="btn btn-gold" href="https://wa.me/8613237401856?text=Hello%20%E2%80%94%20FTL%20quote%20only%20%28no%20LCL%29.%20Origin%20hub%3A%20%3B%20Destination%20customs%3A%20%3B%20HS%3A%20%3B%20Gross%20kg%3A%20%3B%20CBM%3A%20" rel="noopener noreferrer">FTL quote on WhatsApp</a>
           <a class="btn btn-ghost" href="https://t.me/chinairantrucks" rel="noopener noreferrer">Telegram</a>
@@ -113,6 +120,12 @@
       <strong>Wuqia line</strong> routing: Xinjiang &mdash; Kyrgyzstan &mdash; Uzbekistan &mdash; Turkmenistan &mdash; Iran. Kyrgyzstan levies a <strong>0.4% transit tax</strong> on the cargo-invoice value &mdash; a tax, not freight; it is excluded from the quotation and paid by the customer.<br>
       <strong>Khorgos line</strong> routing: Xinjiang &mdash; Kazakhstan &mdash; Uzbekistan &mdash; Turkmenistan &mdash; Iran. The 0.4% <strong>never applies</strong> here; transit time on request.<br>
       Load ceiling per vehicle: <strong>&le;80 CBM and &le;22 T</strong>; any over-limit portion is quoted separately. Turgart and Alashankou are not operated.</p>
+      <ul class="route-status" aria-label="Route status">
+        <li><span class="st-dot"></span><span class="st-name">Wuqia line · active</span></li>
+        <li><span class="st-dot"></span><span class="st-name">Khorgos line · active</span></li>
+        <li><span class="st-dot off"></span><span class="st-name off">Turgart · not operated</span></li>
+        <li><span class="st-dot off"></span><span class="st-name off">Alashankou · not operated</span></li>
+      </ul>
     </div>
   </section>
 
@@ -138,6 +151,18 @@
   <section class="section" id="route">
     <div class="wrap">
       <h2 class="sec-label">Step-by-Step Overland Transit: China FTL Loading Hubs to Tehran Customs</h2>
+      <div class="corridor-map" role="img" aria-label="Wuqia to Tehran overland corridor schematic">
+        <ol class="map-stops">
+          <li class="map-stop"><span class="map-dot"></span><span class="map-name">China hubs</span><span class="map-sub">Yiwu · Shenzhen · Guangzhou · Shanghai</span></li>
+          <li class="map-stop map-border"><span class="map-dot"></span><span class="map-name">Wuqia</span><span class="map-sub">Export seal · count starts</span></li>
+          <li class="map-stop"><span class="map-dot"></span><span class="map-name">Kyrgyzstan</span><span class="map-sub">Transit</span></li>
+          <li class="map-stop"><span class="map-dot"></span><span class="map-name">Bukhara</span><span class="map-sub">One transload</span></li>
+          <li class="map-stop"><span class="map-dot"></span><span class="map-name">Turkmenistan</span><span class="map-sub">Transit</span></li>
+          <li class="map-stop map-border"><span class="map-dot"></span><span class="map-name">Sarakhs</span><span class="map-sub">Iran entry</span></li>
+          <li class="map-stop map-dest"><span class="map-dot"></span><span class="map-name">Tehran West</span><span class="map-sub">Delivery · 21–23 days</span></li>
+        </ol>
+        <div class="map-scale"><span>Domestic leg · within 7 days</span><span><strong>21–23 days from Wuqia</strong></span></div>
+      </div>
       <ol class="timeline">
       <li><span class="tl-day">Domestic leg &middot; typically within 7 days</span><h3>Origin hub loading and export clearance</h3><p>FTL loading at Yiwu (Suxi), Shenzhen (Pinghu), Guangzhou (Baiyun) and Shanghai. Packing list and invoice check, palletising and securing into 13.5 m curtainsiders, export declaration filing and manifest pre-recording. This leg is an estimate confirmed per booking and is <strong>not included in the day counts below</strong>.</p></li>
       <li><span class="tl-day">The count starts here</span><h3>Export clearance and sealing at Wuqia (or exit via Khorgos)</h3><p>Export release at the crossing. Customs verifies the load and applies the TIR seal and a tamper-evident e-seal, and the TIR carnet is endorsed. <strong>Published transit times are counted from this moment.</strong> The Khorgos routing runs Xinjiang &mdash; Kazakhstan &mdash; Uzbekistan &mdash; Turkmenistan &mdash; Iran; transit time on request.</p></li>
@@ -153,9 +178,9 @@
     <div class="wrap">
       <h2 class="sec-label">Authorized Cargo Classifications &amp; Handling Protocols</h2>
       <div class="cargo-photos">
-        <img src="../img/cargo-loaded.webp" width="900" height="640" alt="Loading" loading="lazy" decoding="async">
-        <img src="../img/cargo-forklift.webp" width="900" height="640" alt="Forklift loading" loading="lazy" decoding="async">
-        <img src="../img/cargo-crates.webp" width="900" height="640" alt="Palletized crates" loading="lazy" decoding="async">
+        <img src="../img/cargo-loaded.webp" width="900" height="640" alt="Loading" loading="eager" fetchpriority="high" decoding="async">
+        <img src="../img/cargo-forklift.webp" width="900" height="640" alt="Forklift loading" loading="eager" fetchpriority="high" decoding="async">
+        <img src="../img/cargo-crates.webp" width="900" height="640" alt="Palletized crates" loading="eager" fetchpriority="high" decoding="async">
       </div>
       <ul class="caps">
       <li><h3>Lithium battery &amp; energy storage systems</h3><p>UN 3480 (lithium-ion cells/packs), UN 3481 (batteries packed with equipment), industrial BESS containers, and solar LiFePO4 packs. Trailers with fire-retardant partitions to UN packaging standards.</p></li>
@@ -175,6 +200,18 @@
       <li>Telematics: dual-mode Beidou / GPS satellite monitoring with hourly coordinate logs and container-door electronic seal status.</li>
       <li>Cargo insurance: comprehensive CMR transit insurance with liability cover up to USD 250,000 per trailer load.</li>
       </ul>
+    </div>
+  </section>
+
+  <section class="section" id="departures">
+    <div class="wrap">
+      <h2 class="sec-label">Recent departures</h2>
+      <ol class="departures">
+        <li><time datetime="2026-09-09">2026-09-09</time><span class="dep-status">departed</span><p>Consolidated at Yiwu · general cargo · Wuqia direct (one Bukhara transload) · to Tehran West Customs</p></li>
+        <li><time datetime="2026-09-02">2026-09-02</time><span class="dep-status">departed</span><p>Consolidated at Yiwu · complete vehicles · Wuqia direct · to Tehran West Customs</p></li>
+        <li><time datetime="2026-08-31">2026-08-31</time><span class="dep-status">departed</span><p>Consolidated at Yiwu · machinery · Wuqia direct · to Tehran West Customs</p></li>
+      </ol>
+      <a class="departures-more" href="articles/departures/">See the full departure log →</a>
     </div>
   </section>
 
