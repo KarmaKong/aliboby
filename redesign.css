@@ -1180,7 +1180,8 @@ body:has(.home-hero) .site-footer .wordmark {
 
   .home #lanes .sec-label,
   .home #lanes .lead-brief,
-  .home #lanes .compare-scroll {
+  .home #lanes .compare-scroll,
+  .home #lanes .route-status {
     grid-column: 1 / 13;
     grid-row: auto;
   }
@@ -1651,6 +1652,7 @@ body:has(.home-hero) .site-footer .wordmark {
 
 /* ---- Route status indicators ---- */
 .route-status {
+  grid-column: 5 / 13;
   display: flex;
   flex-wrap: wrap;
   gap: 10px 22px;
