@@ -54,6 +54,15 @@ body.fa {
   font-family: 'Vazirmatn', Tahoma, sans-serif;
 }
 
+/* 波斯语（阿拉伯文）：禁止字距，避免断开连写字母；放宽紧凑行高 */
+body.fa * {
+  letter-spacing: normal !important;
+}
+
+body.fa .fig {
+  line-height: 1.5;
+}
+
 h1, h2, h3, .sec-label {
   text-wrap: balance;
 }
@@ -953,11 +962,11 @@ h2.sec-label {
   content: '';
   position: absolute;
   inset-inline-end: max(28px, calc((100% - 1180px) / 2));
-  bottom: 18px;
-  width: 148px;
-  height: 137px;
+  bottom: 16px;
+  width: 104px;
+  height: 96px;
   background: url('/brand/cit-stamp.svg') center / contain no-repeat;
-  opacity: 0.9;
+  opacity: 0.72;
   transform: rotate(-8deg);
   pointer-events: none;
 }
@@ -1460,6 +1469,7 @@ body:has(.home-hero) .site-footer .wordmark {
 .skip {
   top: 0;
   transform: translateY(-130%);
+  z-index: 30;
 }
 
 .skip:focus {
@@ -1696,7 +1706,8 @@ body:has(.home-hero) .site-footer .wordmark {
   top: 20px;
   inset-inline-start: max(24px, calc((100% - 1180px) / 2));
   padding: 7px 14px;
-  color: var(--route);
+  color: var(--white);
+  background: var(--route);
   border: 2px solid var(--route);
   font: 700 12px/1 'Outfit', sans-serif;
   letter-spacing: 0.06em;
