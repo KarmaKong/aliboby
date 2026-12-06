@@ -538,7 +538,8 @@ h2.sec-label {
 }
 
 .home #lanes caption {
-  padding: 16px 0 12px;
+  caption-side: top;
+  padding: 0 0 12px;
   color: var(--route-dark);
   font-size: 12px;
   font-weight: 700;
@@ -624,7 +625,11 @@ h2.sec-label {
 }
 
 .compare caption {
+  caption-side: top;
+  padding: 0 0 14px;
   color: var(--muted);
+  font-size: 12px;
+  text-align: start;
 }
 
 /* Route process */
