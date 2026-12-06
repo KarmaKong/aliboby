@@ -27,6 +27,8 @@ html {
   color-scheme: light;
   scroll-padding-top: 92px;
   scrollbar-color: var(--route) var(--paper-2);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 ::selection {
