@@ -763,13 +763,13 @@ h2.sec-label {
 .caps li::before {
   content: counter(cargo-cap, decimal-leading-zero);
   position: absolute;
-  inset: 33px auto auto 0;
+  inset: 25px auto auto 0;
   color: var(--route);
-  font: 700 13px/1 'Outfit', sans-serif;
+  font: 700 17px/1.75 'Outfit', sans-serif;
 }
 
 [dir='rtl'] .caps li::before {
-  inset: 33px 0 auto auto;
+  inset: 25px 0 auto auto;
 }
 
 .caps h3 {
