@@ -1,6 +1,11 @@
 /* China–Iran corridor redesign. Product content and routes remain in the source HTML. */
 @import url('/design-fonts/fonts.css');
 
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 :root {
   --paper: #eee9df;
   --paper-2: #ded7c9;
