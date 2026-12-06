@@ -1011,7 +1011,6 @@ body:has(.home-hero) .site-footer .wordmark {
 }
 
 .post {
-  max-width: 900px;
   padding-block: 72px 96px;
 }
 
