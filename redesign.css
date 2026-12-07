@@ -1752,3 +1752,50 @@ body.fa .badges-sec::after {
     grid-template-columns: 1fr;
   }
 }
+
+/* ---- Floating WhatsApp button ---- */
+.wa-float {
+  position: fixed;
+  bottom: 22px;
+  inset-inline-end: 22px;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #25d366;
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.22);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.wa-float:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.3);
+}
+
+.wa-float:focus-visible {
+  outline: 3px solid var(--signal);
+  outline-offset: 3px;
+}
+
+.wa-float svg {
+  width: 30px;
+  height: 30px;
+  fill: currentColor;
+}
+
+@media (max-width: 680px) {
+  .wa-float {
+    width: 48px;
+    height: 48px;
+    bottom: 16px;
+    inset-inline-end: 16px;
+  }
+  .wa-float svg {
+    width: 26px;
+    height: 26px;
+  }
+}
