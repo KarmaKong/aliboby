@@ -1,77 +1,70 @@
 @font-face {
-  font-family: 'Cormorant Garamond';
-  font-style: normal;
-  font-weight: 300;
-  font-display: swap;
-  src: url(911bf559d287436e.ttf) format('truetype');
-}
-@font-face {
   font-family: 'Inter';
   font-style: normal;
   font-weight: 300;
   font-display: swap;
-  src: url(ee9558be9f8a4d75.ttf) format('truetype');
+  src: url(ee9558be9f8a4d75.woff2) format('woff2');
 }
 @font-face {
   font-family: 'Inter';
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url(a699af1dea30b799.ttf) format('truetype');
+  src: url(a699af1dea30b799.woff2) format('woff2');
 }
 @font-face {
   font-family: 'Inter';
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url(e45972c7e9f24dc3.ttf) format('truetype');
+  src: url(e45972c7e9f24dc3.woff2) format('woff2');
 }
 @font-face {
   font-family: 'Inter';
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url(87e867b52640b3b3.ttf) format('truetype');
+  src: url(87e867b52640b3b3.woff2) format('woff2');
 }
 @font-face {
   font-family: 'Inter';
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url(6f49e1b28bce7339.ttf) format('truetype');
+  src: url(6f49e1b28bce7339.woff2) format('woff2');
 }
 @font-face {
   font-family: 'Vazirmatn';
   font-style: normal;
   font-weight: 300;
   font-display: swap;
-  src: url(ca1caa67d35c9325.ttf) format('truetype');
+  src: url(ca1caa67d35c9325.woff2) format('woff2');
 }
 @font-face {
   font-family: 'Vazirmatn';
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url(c1d7b2caac4b16d6.ttf) format('truetype');
+  src: url(c1d7b2caac4b16d6.woff2) format('woff2');
 }
 @font-face {
   font-family: 'Vazirmatn';
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url(b99b37cfbb0b5792.ttf) format('truetype');
+  src: url(b99b37cfbb0b5792.woff2) format('woff2');
 }
 @font-face {
   font-family: 'Vazirmatn';
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url(807ef757a2ad2e98.ttf) format('truetype');
+  src: url(807ef757a2ad2e98.woff2) format('woff2');
 }
 @font-face {
   font-family: 'Vazirmatn';
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url(6d1573e94b283343.ttf) format('truetype');
+  src: url(6d1573e94b283343.woff2) format('woff2');
 }
