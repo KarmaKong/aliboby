@@ -216,8 +216,8 @@ body.fa .home-hero {
   display: grid;
   grid-template-columns: minmax(0, 7.4fr) minmax(0, 4.6fr);
   align-items: center;
-  min-height: 660px;
-  padding-block: 58px 64px;
+  min-height: 620px;
+  padding-block: 46px 52px;
 }
 
 .hero-copy,
@@ -236,10 +236,10 @@ body.fa .hero-copy {
 .en .home-hero h1,
 body.fa .home-hero h1 {
   max-width: 12.5em;
-  margin: 0 0 24px;
+  margin: 0 0 20px;
   color: var(--white);
   font-family: inherit;
-  font-size: clamp(42px, 4.65vw, 70px);
+  font-size: clamp(38px, 4vw, 58px);
   font-weight: 600;
   line-height: 1.08;
   letter-spacing: -0.035em;
@@ -247,8 +247,8 @@ body.fa .home-hero h1 {
 
 .zh .home-hero h1,
 body.fa .home-hero h1 {
-  font-size: clamp(38px, 3.8vw, 54px);
-  line-height: 1.25;
+  font-size: clamp(32px, 3.2vw, 46px);
+  line-height: 1.3;
   letter-spacing: -0.02em;
 }
 
@@ -257,9 +257,28 @@ body.fa .home-hero h1 {
   white-space: nowrap;
 }
 
+.hero-kicker {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 14px;
+  color: var(--signal);
+  font: 700 12px/1 'Inter', system-ui, sans-serif;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.hero-kicker::before {
+  content: '';
+  flex: 0 0 auto;
+  width: 26px;
+  height: 2px;
+  background: var(--signal);
+}
+
 .home-hero .hero-tag {
   max-width: 610px;
-  margin: 0 0 30px;
+  margin: 0 0 22px;
   color: #c9d3d3;
   font-size: 14px;
   font-weight: 500;
@@ -269,14 +288,13 @@ body.fa .home-hero h1 {
 .hero-bg {
   position: absolute;
   z-index: 1;
-  inset: 0 0 0 60%;
-  width: 40%;
+  inset: 0 0 0 54%;
+  width: 46%;
   height: 100%;
-  border-inline-start: 6px solid var(--route);
 }
 
 [dir='rtl'] .hero-bg {
-  inset: 0 60% 0 0;
+  inset: 0 54% 0 0;
 }
 
 .hero-bg img {
@@ -287,10 +305,41 @@ body.fa .home-hero h1 {
   filter: saturate(0.82) contrast(1.06);
 }
 
+.hero-bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(to bottom, var(--ink) 0%, rgba(11, 32, 40, 0) 30%),
+    linear-gradient(to right, var(--ink) 0%, rgba(11, 32, 40, 0) 44%);
+}
+
+[dir='rtl'] .hero-bg::before {
+  background:
+    linear-gradient(to bottom, var(--ink) 0%, rgba(11, 32, 40, 0) 30%),
+    linear-gradient(to left, var(--ink) 0%, rgba(11, 32, 40, 0) 44%);
+}
+
+.hero-bg::after {
+  content: '';
+  position: absolute;
+  z-index: 2;
+  top: 28px;
+  inset-inline-start: -58px;
+  width: 116px;
+  height: 108px;
+  background: url('/brand/cit-stamp.svg') center / contain no-repeat;
+  transform: rotate(-8deg);
+  filter: drop-shadow(0 6px 16px rgba(0, 0, 0, 0.4));
+  pointer-events: none;
+}
+
 .corridor-rail {
   display: flex;
   width: min(600px, 100%);
-  margin: 0 0 34px;
+  margin: 0 0 24px;
   padding: 0;
   list-style: none;
   direction: ltr;
@@ -461,7 +510,7 @@ body.fa .home-hero h1 {
   font-family: 'Outfit', 'Inter', sans-serif;
   font-size: clamp(24px, 2.4vw, 36px);
   font-weight: 700;
-  line-height: 1.05;
+  line-height: 1.18;
   letter-spacing: -0.03em;
 }
 
@@ -487,7 +536,7 @@ h2.sec-label {
   font-family: inherit;
   font-size: clamp(30px, 3.5vw, 50px);
   font-weight: 600;
-  line-height: 1.12;
+  line-height: 1.3;
   letter-spacing: -0.03em;
 }
 
@@ -937,14 +986,14 @@ h2.sec-label {
 .home main > .post-links {
   width: min(var(--max), calc(100% - 56px));
   margin: 0 auto;
-  padding: 34px 0 48px;
+  padding: 36px 0 52px;
   color: var(--muted);
   background: transparent;
   border: 0;
   border-top: 1px solid var(--line);
   border-radius: 0;
-  font-size: 12px;
-  line-height: 2.2;
+  font-size: 14px;
+  line-height: 2.1;
 }
 
 .home main > .post-links a {
@@ -954,7 +1003,7 @@ h2.sec-label {
 /* Footer */
 .site-footer {
   position: relative;
-  padding: 42px 0;
+  padding: 42px 0 72px;
   overflow: hidden;
   color: #aebcbd;
   background: #06161c;
@@ -964,11 +1013,11 @@ h2.sec-label {
   content: '';
   position: absolute;
   inset-inline-end: max(28px, calc((100% - 1180px) / 2));
-  bottom: 16px;
-  width: 104px;
-  height: 96px;
+  bottom: 20px;
+  width: 62px;
+  height: 58px;
   background: url('/brand/cit-stamp.svg') center / contain no-repeat;
-  opacity: 0.72;
+  opacity: 0.5;
   transform: rotate(-8deg);
   pointer-events: none;
 }
@@ -1453,9 +1502,9 @@ body:has(.home-hero) .site-footer .wordmark {
 
   .site-footer::after {
     inset-inline-end: 16px;
-    bottom: 14px;
-    width: 108px;
-    height: 100px;
+    bottom: 18px;
+    width: 56px;
+    height: 52px;
   }
 }
 
@@ -1728,7 +1777,7 @@ body.fa .badges-sec::after {
 
 /* ---- Truck photo framing ---- */
 .hero-bg img {
-  object-position: 48% 50%;
+  object-position: 58% 50%;
 }
 
 @media (max-width: 980px) {
