@@ -1266,10 +1266,12 @@ body:has(.home-hero) .site-footer .wordmark {
     gap: 18px;
   }
 
+  .quote .sec-label,
   .quote .lede,
   .quote-items,
   .quote .hero-actions {
     grid-column: 1;
+    grid-row: auto;
   }
 }
 
@@ -1526,6 +1528,13 @@ body:has(.home-hero) .site-footer .wordmark {
     bottom: 18px;
     width: 56px;
     height: 52px;
+  }
+}
+
+@media (max-width: 640px) {
+  /* site.css hides the thumbnail at this width. */
+  .way-row .ttl {
+    grid-column: 1 / -1;
   }
 }
 
