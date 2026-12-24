@@ -1070,6 +1070,16 @@ body:has(.home-hero) .site-footer .wordmark {
   padding-block: 72px 96px;
 }
 
+.post .btn-ghost {
+  color: var(--ink);
+  border-color: currentColor;
+}
+
+.post .btn-ghost:is(:hover, :focus-visible) {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
 .post h1 {
   max-width: 16em;
   margin: 0 0 36px;
@@ -1294,9 +1304,20 @@ body:has(.home-hero) .site-footer .wordmark {
     gap: 12px;
   }
 
-  .header-nav > a:not(.contact),
-  .nav > a:not(.wa) {
-    display: none;
+  .site-header .wrap > .header-nav {
+    width: auto;
+    min-width: 0;
+    justify-content: flex-end;
+    gap: 8px;
+    font-size: 12px;
+  }
+
+  .header-nav > a {
+    white-space: nowrap;
+  }
+
+  .lang-menu {
+    flex-wrap: wrap;
   }
 
   .header-nav .contact,
@@ -1838,13 +1859,6 @@ body.fa .badges-sec::after {
 
 @media (max-width: 680px) {
   .wa-float {
-    width: 48px;
-    height: 48px;
-    bottom: 16px;
-    inset-inline-end: 16px;
-  }
-  .wa-float svg {
-    width: 26px;
-    height: 26px;
+    display: none;
   }
 }
