@@ -5,7 +5,7 @@
 <script>document.documentElement.classList.add('js');</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>How to calculate cargo volume and weight: from centimetres to CBM | chinairantrucks</title>
-<meta name="description" content="Each row is one cargo type with identical dimensions: length × width × height in centimetres divided by 1,000,000 gives CBM. Count the pallet in the dimensions and height. Cap per truck: 80 CBM and 22 T.">
+<meta name="description" content="Each row is one cargo type with identical dimensions: length × width × height (cm) × quantity ÷ 1,000,000 gives total CBM for the row. Count the pallet in the dimensions and height. Cap per truck: 80 CBM and 22 T.">
 <link rel="icon" href="../../../favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../../apple-touch-180.png" sizes="180x180">
@@ -17,7 +17,7 @@
 <link rel="alternate" hreflang="x-default" href="https://chinairantrucks.com/articles/volume-calculator/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="How to calculate cargo volume and weight: from centimetres to CBM | chinairantrucks">
-<meta property="og:description" content="Each row is one cargo type with identical dimensions: length × width × height in centimetres divided by 1,000,000 gives CBM. Count the pallet in the dimensions and height. Cap per truck: 80 CBM and 22 T.">
+<meta property="og:description" content="Each row is one cargo type with identical dimensions: length × width × height (cm) × quantity ÷ 1,000,000 gives total CBM for the row. Count the pallet in the dimensions and height. Cap per truck: 80 CBM and 22 T.">
 <meta property="og:url" content="https://chinairantrucks.com/en/articles/volume-calculator/">
 <meta property="og:site_name" content="chinairantrucks">
 <meta property="og:locale" content="en_US">
@@ -30,10 +30,10 @@
 <meta property="article:modified_time" content="2026-09-07">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="How to calculate cargo volume and weight: from centimetres to CBM | chinairantrucks">
-<meta name="twitter:description" content="Each row is one cargo type with identical dimensions: length × width × height in centimetres divided by 1,000,000 gives CBM. Count the pallet in the dimensions and height. Cap per truck: 80 CBM and 22 T.">
+<meta name="twitter:description" content="Each row is one cargo type with identical dimensions: length × width × height (cm) × quantity ÷ 1,000,000 gives total CBM for the row. Count the pallet in the dimensions and height. Cap per truck: 80 CBM and 22 T.">
 <meta name="twitter:image" content="https://chinairantrucks.com/og-v2.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"How to calculate cargo volume and weight: from centimetres to CBM","description":"Each row is one cargo type with identical dimensions: length × width × height in centimetres divided by 1,000,000 gives CBM. Count the pallet in the dimensions and height. Cap per truck: 80 CBM and 22 T.","inLanguage":"en","url":"https://chinairantrucks.com/en/articles/volume-calculator/","mainEntityOfPage":"https://chinairantrucks.com/en/articles/volume-calculator/","image":"https://chinairantrucks.com/og-v2.png","datePublished":"2026-12-24","dateModified":"2026-12-24","author":{"@type":"Organization","name":"chinairantrucks"},"publisher":{"@type":"Organization","name":"chinairantrucks","url":"https://chinairantrucks.com/"}}
+{"@context":"https://schema.org","@type":"Article","headline":"How to calculate cargo volume and weight: from centimetres to CBM","description":"Each row is one cargo type with identical dimensions: length × width × height (cm) × quantity ÷ 1,000,000 gives total CBM for the row. Count the pallet in the dimensions and height. Cap per truck: 80 CBM and 22 T.","inLanguage":"en","url":"https://chinairantrucks.com/en/articles/volume-calculator/","mainEntityOfPage":"https://chinairantrucks.com/en/articles/volume-calculator/","image":"https://chinairantrucks.com/og-v2.png","datePublished":"2026-12-24","dateModified":"2026-12-25","author":{"@type":"Organization","name":"chinairantrucks"},"publisher":{"@type":"Organization","name":"chinairantrucks","url":"https://chinairantrucks.com/"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"chinairantrucks","item":"https://chinairantrucks.com/en/"},{"@type":"ListItem","position":2,"name":"Articles","item":"https://chinairantrucks.com/en/articles/"},{"@type":"ListItem","position":3,"name":"Wuqia, Kashgar or Khorgos: where the 0.4% applies","item":"https://chinairantrucks.com/en/articles/volume-calculator/"}]}
@@ -57,9 +57,9 @@
           <svg class="i-globe" viewBox="0 0 64 64" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="23" stroke-width="2"/><ellipse cx="32" cy="32" rx="10" ry="23" stroke-width="2"/><path d="M9 32h46" stroke-width="2"/><path d="M13 19c12 6 26 6 38 0M13 45c12-6 26-6 38 0" stroke-width="1.2"/></svg>
         </button>
         <div class="lang-menu" id="lang-menu">
-          <a class="lang" href="../../../" lang="fa" dir="rtl" hreflang="fa">فارسی</a>
-          <a class="lang" href="../../../zh.html" lang="zh-Hans" hreflang="zh-Hans">中文</a>
-          <a class="lang" href="../../" lang="en" hreflang="en" aria-current="page">EN</a>
+          <a class="lang" href="/articles/volume-calculator/" lang="fa" dir="rtl" hreflang="fa">فارسی</a>
+          <a class="lang" href="/zh/articles/volume-calculator/" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+          <a class="lang" href="/en/articles/volume-calculator/" lang="en" hreflang="en" aria-current="page">EN</a>
         </div>
       </div>
     </nav>
@@ -72,12 +72,12 @@
     <p>Before the enquiry, calculate the cargo volume correctly. This page opens the method of the volume calculator.</p>
     <ul class="post-facts" aria-label="Key facts">
       <li>Each row = one cargo type with identical dimensions</li>
-      <li>Length × width × height (cm) ÷ 1,000,000 = CBM</li>
+      <li>Length × width × height (cm) × quantity ÷ 1,000,000 = total CBM for the row</li>
       <li>If the cargo sits on a pallet, count the pallet in the dimensions and height</li>
       <li>Cap per truck: 80 CBM and 22 T; whichever fills first decides</li>
     </ul>
     <h2>How to measure one row</h2>
-    <p>Each row is one cargo type with identical dimensions. Multiply length × width × height in centimetres and divide by 1,000,000 to get CBM; then multiply the unit weight by the count.</p>
+    <p>Each row is one cargo type with identical dimensions. Multiply length × width × height in centimetres and divide by 1,000,000 to get CBM per unit. Row volume = CBM per unit × quantity. Row weight = unit weight × quantity. Add the rows for shipment totals.</p>
 
     <h2>The pallet is inside the row</h2>
     <p>If the cargo sits on a pallet, count the pallet itself in the dimensions and height. Every row is counted by its outside dimensions.</p>
@@ -127,6 +127,6 @@
         async src="../../../js/count.js"></script>
 <script defer src="../../../js/lang.js"></script>
 <script>addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a");if(!a||!a.href)return;var t=a.href.indexOf("wa.me/")>-1?"wa":a.href.indexOf("t.me/")>-1?"tg":a.href.slice(0,7)==="mailto:"?"email":0;if(t&&window.goatcounter&&goatcounter.count)goatcounter.count({path:t+":"+location.pathname,title:t.toUpperCase()+" click",event:true})});</script>
-<noscript><img src="https://chinairantrucks.goatcounter.com/count?p=/en/articles/wuqia-khorgos/" alt="" width="1" height="1"></noscript>
+<noscript><img src="https://chinairantrucks.goatcounter.com/count?p=/en/articles/volume-calculator/" alt="" width="1" height="1"></noscript>
 </body>
 </html>

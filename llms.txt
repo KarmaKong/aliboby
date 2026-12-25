@@ -16,7 +16,7 @@
 - 交割凭证 / Handover: 海关入库单 Ghabz-e Anbar / قبض انبار；伊朗海关系统 ASYCUDA / warehouse entry receipt; Iran customs system ASYCUDA
 - 货类 / Cargo: 普货(汽配/电子/机械/建材) + 9类锂电 UN3480/3481、光伏与储能 BESS、超限大件机械、化工原料(附 16 项 MSDS)；整车/新能源车按项目、成套项目另询；法检货缺商检手续价格另议 / general cargo + Class 9 lithium (UN3480/3481), solar & BESS, out-of-gauge machinery, chemicals with a 16-section MSDS; complete vehicles / EVs on a project basis; statutory-inspection cargo without paperwork priced case by case
 - 装法与起运 / Modes: 整车 FTL(13.5m 帘布车 / 17.5m 低平板)，不接拼箱/LCL；发车按批次安排、不公布固定班期 / FTL only (13.5 m curtainsider / 17.5 m low-bed), no LCL; departures arranged per batch, no published fixed schedule
-- 车队与保障 / Fleet: 45+ 台自有及协议调度的 480–540HP 帘布半挂(13.5m) + 17.5m 低平板超限车，符合 IRU 过境技术标准；中亚过境段车头/司机可能为过境国持牌协作承运人；北斗三号+GPS 双模定位、门磁电子封签；CMR 一切险每车最高 25 万美元；TIR 国际道路运输经营资质，出境口岸与德黑兰派驻调度 / 45+ owned and contracted 480–540 HP curtainsider trailers to IRU spec, plus 17.5 m low-beds; on the Central Asia legs the tractor/driver may be a vetted transit-country partner carrier; Beidou-3+GPS, electronic seals, CMR insurance up to USD 250,000 per load, registered TIR operator
+- 车队与保障 / Fleet: 45+ 台自有及协议调度的 480–540HP 帘布半挂(13.5m) + 17.5m 低平板超限车，符合 IRU 过境技术标准；中亚过境段车头/司机可能为过境国持牌协作承运人；北斗三号+GPS 双模定位、门磁电子封签；CMR 基础承运人责任险每车责任上限为 25 万美元，货物一切险需另行投保；TIR 国际道路运输经营资质，出境口岸与德黑兰派驻调度 / 45+ owned and contracted 480–540 HP curtainsider trailers to IRU spec, plus 17.5 m low-beds; on the Central Asia legs the tractor/driver may be a vetted transit-country partner carrier; Beidou-3+GPS, electronic seals, CMR carrier liability up to USD 250,000 per load (all-risk cargo insurance is separate), registered TIR operator
 - 0.4%: 仅乌恰线(过吉尔吉斯)有，是货值发票 0.4% 税、不是运费、报价不含；霍尔果斯线不加 / only on the Wuqia (Kyrgyzstan) line, a 0.4% invoice-value tax, not freight, excluded from the quote; the Khorgos line does not add it
 - 询价三样 / To get a quote: 始发仓 origin hub；目的海关(马什哈德 / 德黑兰) destination customs；货物数据(HS 编码、总重 KG、体积 CBM) cargo data
 - 不做 / Not offered: 网页挂运价 no published rates；伊朗清关 Iran customs clearance；海运/铁运报价(中吉乌铁路在建未通) sea/rail quotes (CKU railway not open)
@@ -70,6 +70,20 @@
 - [篷车不是集装箱：中伊汽运的装载与换装](https://chinairantrucks.com/zh/articles/curtain-side-not-container/)
 - [重货发伊朗：一车先撞 22 吨，不是 80 立方](https://chinairantrucks.com/zh/articles/twenty-two-tonnes/)
 - [五金工具发伊朗：重量、电池与品牌，装车前先过一遍](https://chinairantrucks.com/zh/articles/hardware-tools/)
+- [电缆盘发伊朗：直径、重量与固定](https://chinairantrucks.com/zh/articles/cable-drums/)
+- [轮胎发伊朗：重量、计数与捆扎](https://chinairantrucks.com/zh/articles/tires/)
+- [喀什线:从新疆到伊朗的两条走廊](https://chinairantrucks.com/zh/articles/kashgar-corridor/)
+- [化工与聚合物原料从中国到伊朗:先备 MSDS](https://chinairantrucks.com/zh/articles/polymer-chemical-cargo/)
+- [什么货上这趟车:承运货类一览](https://chinairantrucks.com/zh/articles/cargo-types-overview/)
+- [车队与资质:谁在运你的货](https://chinairantrucks.com/zh/articles/fleet-and-credentials/)
+- [义乌、深圳、广州还是上海:始发仓怎么写](https://chinairantrucks.com/zh/articles/hub-selection/)
+- [中国仓库里发生什么:从交货到出口申报](https://chinairantrucks.com/zh/articles/warehouse-process/)
+- [霍尔果斯线:经哈萨克斯坦到伊朗海关](https://chinairantrucks.com/zh/articles/khorgos-line/)
+- [货物保险:CMR 基础与高价值货全险补充](https://chinairantrucks.com/zh/articles/all-risk-insurance/)
+- [一票货两个目的海关:马什哈德和德黑兰分开写](https://chinairantrucks.com/zh/articles/two-destinations/)
+- [货物体积和重量怎么算：从厘米到方数](https://chinairantrucks.com/zh/articles/volume-calculator/)
+- [必检货物：先备查验文件，否则单独计费查验](https://chinairantrucks.com/zh/articles/inspection-cargo/)
+- [WhatsApp、Telegram 还是邮件：询价从哪个渠道发](https://chinairantrucks.com/zh/articles/quote-channels/)
 
 ## مقالات · فارسی / Articles (Persian)
 
@@ -119,6 +133,20 @@
 - [تریلر چادری نه کانتینر: مهار، حجم و تعویض بار](https://chinairantrucks.com/articles/curtain-side-not-container/)
 - [بار سنگین به ایران: سقف ۲۲ تن زودتر از حجم پر می‌شود](https://chinairantrucks.com/articles/twenty-two-tonnes/)
 - [ابزار و یراق از چین به ایران: وزن، باتری و برند پیش از بارگیری](https://chinairantrucks.com/articles/hardware-tools/)
+- [قرقره کابل به ایران: قطر، وزن و مهار](https://chinairantrucks.com/articles/cable-drums/)
+- [لاستیک خودرو از چین به ایران: وزن، شمارش و مهار](https://chinairantrucks.com/articles/tires/)
+- [خط کاشغر: دو کریدور از سین‌کیانگ تا ایران](https://chinairantrucks.com/articles/kashgar-corridor/)
+- [مواد اولیه شیمیایی و پلیمری از چین به ایران: اول MSDS](https://chinairantrucks.com/articles/polymer-chemical-cargo/)
+- [چه باری روی این خط می‌رود: کالاهای مجاز در یک نگاه](https://chinairantrucks.com/articles/cargo-types-overview/)
+- [ناوگان و مجوزها: چه کسی بار شما را می‌برد](https://chinairantrucks.com/articles/fleet-and-credentials/)
+- [ایوو، شنژن، گوانگژو یا شانگهای: انبار مبدأ را چطور بنویسیم](https://chinairantrucks.com/articles/hub-selection/)
+- [در انبار چین چه می‌گذرد: از تحویل بار تا اظهار صادراتی](https://chinairantrucks.com/articles/warehouse-process/)
+- [خط خورگوس: از قزاقستان تا گمرک ایران](https://chinairantrucks.com/articles/khorgos-line/)
+- [بیمه بار: CMR پایه و تکمیل همه‌خطر برای بار باارزش](https://chinairantrucks.com/articles/all-risk-insurance/)
+- [یک محموله، دو گمرک مقصد: مشهد و تهران را جدا بنویسید](https://chinairantrucks.com/articles/two-destinations/)
+- [حجم و وزن بار را چطور حساب کنیم: از سانتی‌متر تا CBM](https://chinairantrucks.com/articles/volume-calculator/)
+- [کالای مشمول بازرسی: اوراق اول، وگرنه بازرسی جداگانه](https://chinairantrucks.com/articles/inspection-cargo/)
+- [واتس‌اپ، تلگرام یا ایمیل: استعلام را از کدام کانال بفرستید](https://chinairantrucks.com/articles/quote-channels/)
 
 ## Articles (English)
 
@@ -168,6 +196,20 @@
 - [Not a container: how Iran cargo is loaded](https://chinairantrucks.com/en/articles/curtain-side-not-container/)
 - [Heavy cargo to Iran: 22 tonnes comes first, then volume](https://chinairantrucks.com/en/articles/twenty-two-tonnes/)
 - [Tools and hardware to Iran: weight, batteries and brands before loading](https://chinairantrucks.com/en/articles/hardware-tools/)
+- [Cable drums to Iran: diameter & weight](https://chinairantrucks.com/en/articles/cable-drums/)
+- [Tyres to Iran: weight, counting and lashing](https://chinairantrucks.com/en/articles/tires/)
+- [The Kashgar line: two corridors from Xinjiang to Iran](https://chinairantrucks.com/en/articles/kashgar-corridor/)
+- [Polymer and chemical raw materials from China to Iran: MSDS first](https://chinairantrucks.com/en/articles/polymer-chemical-cargo/)
+- [What cargo rides this line: accepted cargo at a glance](https://chinairantrucks.com/en/articles/cargo-types-overview/)
+- [Fleet and credentials: who carries your cargo](https://chinairantrucks.com/en/articles/fleet-and-credentials/)
+- [Yiwu, Shenzhen, Guangzhou or Shanghai: how to name the origin hub](https://chinairantrucks.com/en/articles/hub-selection/)
+- [Inside the China warehouse: from handover to export declaration](https://chinairantrucks.com/en/articles/warehouse-process/)
+- [The Khorgos line: via Kazakhstan to Iranian customs](https://chinairantrucks.com/en/articles/khorgos-line/)
+- [Cargo insurance: base CMR and all-risk top-up for valuable cargo](https://chinairantrucks.com/en/articles/all-risk-insurance/)
+- [One shipment, two destination customs: write Mashhad and Tehran separately](https://chinairantrucks.com/en/articles/two-destinations/)
+- [How to calculate cargo volume and weight: from centimetres to CBM](https://chinairantrucks.com/en/articles/volume-calculator/)
+- [Inspection-subject cargo: papers first, otherwise separate inspection](https://chinairantrucks.com/en/articles/inspection-cargo/)
+- [WhatsApp, Telegram or email: which channel to send the enquiry from](https://chinairantrucks.com/en/articles/quote-channels/)
 
 ## 站点 / Site
 
