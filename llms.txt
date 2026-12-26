@@ -217,6 +217,12 @@
 - [Inspection-subject cargo: papers first, otherwise separate inspection](https://chinairantrucks.com/en/articles/inspection-cargo/)
 - [WhatsApp, Telegram or email: which channel to send the enquiry from](https://chinairantrucks.com/en/articles/quote-channels/)
 
+## Tools · FTL quotes only / 仅整车询价 / فقط استعلام دربست
+
+- [China–Iran truck load calculator: LTL or FTL?](https://chinairantrucks.com/en/calculator/)
+- [中伊卡航装车计算器：拼车还是整车？](https://chinairantrucks.com/zh/calculator/)
+- [محاسبه بار کامیون از چین به ایران: خرده‌بار یا دربست؟](https://chinairantrucks.com/calculator/)
+
 ## 站点 / Site
 
 - [首页 · فارسی](https://chinairantrucks.com/)
