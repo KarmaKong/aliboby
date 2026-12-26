@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <script>document.documentElement.classList.add('js');</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CBM 计算:一车装得下吗 | chinairantrucks</title>
-<meta name="description" content="输入每行的长宽高(厘米)和单件重量(公斤),自动累加总体积 CBM 与毛重,判断这票货是否装得下一辆篷车:目前每车上限 80 CBM、22 吨。">
+<title>中伊卡航装车计算器：拼车还是整车？ | chinairantrucks</title>
+<meta name="description" content="按件或托盘输入包装后的尺寸和单件毛重，核算每车 80 CBM、22 吨的双重上限。免费使用，无需登录。">
 <link rel="canonical" href="https://chinairantrucks.com/zh/calculator/">
 <link rel="alternate" hreflang="fa" href="https://chinairantrucks.com/calculator/">
 <link rel="alternate" hreflang="en" href="https://chinairantrucks.com/en/calculator/">
@@ -16,18 +16,18 @@
 <link rel="apple-touch-icon" href="../../apple-touch-180.png" sizes="180x180">
 <link rel="stylesheet" href="../../css/site.css">
 <meta property="og:type" content="website">
-<meta property="og:title" content="CBM 计算:一车装得下吗 | chinairantrucks">
-<meta property="og:description" content="输入每行的长宽高(厘米)和单件重量(公斤),自动累加总体积 CBM 与毛重,判断这票货是否装得下一辆篷车:目前每车上限 80 CBM、22 吨。">
+<meta property="og:title" content="中伊卡航装车计算器：拼车还是整车？ | chinairantrucks">
+<meta property="og:description" content="按件或托盘输入包装后的尺寸和单件毛重，核算每车 80 CBM、22 吨的双重上限。免费使用，无需登录。">
 <meta property="og:url" content="https://chinairantrucks.com/zh/calculator/">
 <meta property="og:site_name" content="chinairantrucks">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://chinairantrucks.com/og-v2.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="CBM 计算:一车装得下吗 | chinairantrucks">
-<meta name="twitter:description" content="输入每行的长宽高(厘米)和单件重量(公斤),自动累加总体积 CBM 与毛重,判断这票货是否装得下一辆篷车:目前每车上限 80 CBM、22 吨。">
+<meta name="twitter:title" content="中伊卡航装车计算器：拼车还是整车？ | chinairantrucks">
+<meta name="twitter:description" content="按件或托盘输入包装后的尺寸和单件毛重，核算每车 80 CBM、22 吨的双重上限。免费使用，无需登录。">
 <meta name="twitter:image" content="https://chinairantrucks.com/og-v2.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","name":"体积与重量计算:这票货一车装得下吗","description":"按行累加体积与毛重,对照一辆篷车的上限(目前 ≤80 CBM 且 ≤22 吨),判断是否需要两辆车。","inLanguage":"zh-Hans","url":"https://chinairantrucks.com/zh/calculator/","isPartOf":{"@type":"WebSite","name":"chinairantrucks","url":"https://chinairantrucks.com/"}}
+{"@context":"https://schema.org","@type":"WebApplication","name":"中伊卡航装车计算器：拼车还是整车？","description":"按件或托盘输入包装后的尺寸和单件毛重，核算每车 80 CBM、22 吨的双重上限。免费使用，无需登录。","inLanguage":"zh-Hans","url":"https://chinairantrucks.com/zh/calculator/","isPartOf":{"@type":"WebSite","name":"chinairantrucks","url":"https://chinairantrucks.com/"},"applicationCategory":"BusinessApplication","operatingSystem":"Any","isAccessibleForFree":true}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"chinairantrucks","item":"https://chinairantrucks.com/zh.html"},{"@type":"ListItem","position":2,"name":"体积与重量计算","item":"https://chinairantrucks.com/zh/calculator/"}]}
@@ -35,30 +35,10 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","inLanguage":"zh-Hans","mainEntity":[{"@type":"Question","name":"CBM 是立方米吗?","acceptedAnswer":{"@type":"Answer","text":"是。1 CBM 就是 1 立方米:100×100×100 厘米的箱体,也就是 1,000,000 立方厘米。"}},{"@type":"Question","name":"能只订半车吗?","acceptedAnswer":{"@type":"Answer","text":"不能。这条线只接整车 FTL,不拼箱、不拼别家的货,半车拼装在这里不接。"}},{"@type":"Question","name":"托盘要单独一行吗?","acceptedAnswer":{"@type":"Answer","text":"带托盘的货按外廓尺寸量,高度含托盘本身,不拆开算。"}},{"@type":"Question","name":"货很重但体积小怎么算?","acceptedAnswer":{"@type":"Answer","text":"22 吨是一辆车的上限。重货往往体积没到、重量先到,所以看着不多的一票也可能算出两辆。"}},{"@type":"Question","name":"这个结果算确认订车吗?","acceptedAnswer":{"@type":"Answer","text":"不算。这只是按公布上限做的量算;实际装车以仓库码放和调度复核为准。"}}]}
 </script>
-<style>
-.calc { margin: 28px 0 8px; padding: 22px 20px; border: var(--rule); border-inline-start: var(--stub) solid var(--gold); background: #fffdf8; }
-.calc-head { display: grid; gap: 8px; grid-template-columns: repeat(6, minmax(0, 1fr)); font-size: 0.78rem; color: var(--muted); font-weight: 700; margin-bottom: 6px; }
-.calc-row { display: grid; gap: 8px; grid-template-columns: repeat(6, minmax(0, 1fr)); align-items: end; margin-bottom: 10px; }
-.calc-row label { display: grid; gap: 3px; font-size: 0.8rem; font-weight: 400; color: var(--muted); }
-.calc-row input { font: inherit; font-size: 0.95rem; color: var(--ink); background: var(--paper); border: 1px solid var(--navy); border-radius: var(--radius); padding: 7px 8px; width: 100%; }
-.calc-row button { font: inherit; font-size: 1.1rem; line-height: 1; color: var(--muted); background: transparent; border: 1px solid var(--line); border-radius: var(--radius); padding: 8px 0; cursor: pointer; }
-.calc-row button:hover { color: #8a2b1f; border-color: #8a2b1f; }
-.calc-out { margin-top: 14px; padding: 14px 16px; border: 1px solid var(--line); background: var(--paper); }
-.calc-out p { margin: 4px 0; }
-.calc-out .verdict { font-weight: 700; font-size: 1.05rem; }
-.calc-out .ok { color: #1f6b3a; }
-.calc-out .over { color: #8a2b1f; }
-.calc-note { font-size: 0.82rem; color: var(--muted); margin-top: 8px; }
-@media (min-width: 761px) {
-  .calc-row label > span { display: none; }
-}
-@media (max-width: 760px) {
-  .calc-head { display: none; }
-  .calc-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-</style>
+
 <script src="../../js/posthog.js"></script>
 <link rel="stylesheet" href="/redesign.css" />
+<link rel="stylesheet" href="/css/calculator.css">
 </head>
 <body class="zh">
 <a class="skip" href="#main">跳到正文</a>
@@ -84,25 +64,42 @@
 <main id="main" class="post">
   <div class="wrap">
     <p class="post-kicker">工具</p>
-    <h1>体积与重量计算:这票货一车装得下吗</h1>
-    <p>判断一票货是一辆车还是两辆车,只看两个数:体积和毛重。下面按行填,工具会把各行加起来,再和一辆篷车的上限对一遍。运价和时效不在这一页。</p>
+    <h1>中伊卡航装车计算器：拼车还是整车？</h1>
+    <p>按件或托盘输入包装后的尺寸和单件毛重，核算每车 80 CBM、22 吨的双重上限。免费使用，无需登录。</p>
+    <div class="calc ph-no-capture ph-no-record">
+      <div class="calc-tools">
+        <span>用示例替换全部数据：</span>
+        <button type="button" data-preset="tiles">瓷砖</button>
+        <button type="button" data-preset="parts">重卡配件</button>
+      </div>
+      <template id="calc-row">
+        <div class="calc-row">
+            <label>件数或托数<input dir="ltr" inputmode="numeric" maxlength="13" autocomplete="off"></label>
+            <label>长 (cm)<input dir="ltr" inputmode="decimal" maxlength="13" autocomplete="off"></label>
+            <label>宽 (cm)<input dir="ltr" inputmode="decimal" maxlength="13" autocomplete="off"></label>
+            <label>高 (cm)<input dir="ltr" inputmode="decimal" maxlength="13" autocomplete="off"></label>
+            <label>单件毛重 (kg)<input dir="ltr" inputmode="decimal" maxlength="13" autocomplete="off"></label>
+            <button type="button" aria-label="删除本行">×</button>
+        </div>
+      </template>
+      <div id="calc-rows"></div>
+      <button type="button" id="calc-add">+ 添加一行</button>
+      <div class="calc-out" id="calc-out" role="status" aria-atomic="true"></div>
+      <div id="calc-actions" class="calc-actions" hidden>
+        <a class="btn btn-gold ph-no-capture" id="calc-wa" rel="noopener noreferrer">WhatsApp 整车询价</a>
+        <button type="button" class="btn btn-ghost" id="calc-copy">复制摘要</button>
+      </div>
+      <p role="status" id="calc-feedback"></p>
+      <textarea readonly hidden rows="5" id="calc-manual" aria-label="复制摘要"></textarea>
+      <p class="calc-note">本站只接整车。实际运价和时效以书面报价为准。货物形状、堆叠和加固会影响可装数量。</p>
+      <p class="calc-note">粗略建议：体积和重量均不足单车上限的一半时，可向其他服务商比较拼车方案；否则优先考虑整车。这不是计价标准。</p>
+    </div>
     <ul class="post-facts" aria-label="要点">
       <li>一辆车目前的上限:≤80 CBM 且 ≤22 吨,两个上限同时生效</li>
       <li>用车是篷车(篷布半挂 / 侧帘车),不是集装箱</li>
       <li>只接整车 FTL,这条线不做拼箱、不拼别人的货</li>
       <li>超长、超宽的件逐票单独核,不在这个工具里</li>
     </ul>
-    <div class="calc">
-      <div class="calc-head" aria-hidden="true">
-        <span>件数</span><span>长(cm)</span><span>宽(cm)</span><span>高(cm)</span><span>单件重量(kg)</span><span></span>
-      </div>
-      <div id="calc-rows"></div>
-      <p><button type="button" class="btn btn-ghost" id="calc-add">加一行</button></p>
-      <div class="calc-out" id="calc-out" role="status" aria-live="polite">
-        <p class="verdict">填入尺寸后这里出结果。</p>
-      </div>
-      <p class="calc-note">这是按一辆车上限做的量算,不是订车确认;体积能不能用满要看形状和码放。</p>
-    </div>
     <h2>一行货怎么量</h2>
     <p>同一尺寸、同一重量的一批纸箱算一行。单件按厘米量,长×宽×高,除以 1,000,000 得 CBM,再乘件数;单件过秤乘件数得毛重。带托盘的货连托盘一起量:托盘的长宽和整个高度都算在这一行里。</p>
     <h2>一辆篷车装多少</h2>
@@ -151,72 +148,24 @@
 <script data-goatcounter="https://chinairantrucks.goatcounter.com/count"
         async src="../../js/count.js"></script>
 <script defer src="../../js/lang.js"></script>
-<script>
-(function(){
-  var CAP_CBM = 80, CAP_KG = 22000;
-  var box = document.getElementById('calc-rows');
-  var out = document.getElementById('calc-out');
-  var add = document.getElementById('calc-add');
-  var T = {
-    empty: '填入尺寸后这里出结果。',
-    cbm: '总体积', kg: '毛重', of: '/', 
-    ok: '一车装得下。', over: '超过一辆车的上限。',
-    need: '需要车辆数', liftCbm: '这一票是被体积上限卡住的',
-    liftKg: '这一票是被重量上限卡住的',
-    bad: '有一行填了重量但没填尺寸', remove: '删除这一行'
-  };
-  function num(v){ var x = parseFloat(String(v).replace(',', '.')); return isFinite(x) && x > 0 ? x : 0; }
-  function labels(){ return ['件数','长(cm)','宽(cm)','高(cm)','单件重量(kg)']; }
-  function row(){
-    var d = document.createElement('div');
-    d.className = 'calc-row';
-    ['q','l','w','h','m'].forEach(function(k, i){
-      var lab = document.createElement('label');
-      var span = document.createElement('span');
-      span.textContent = labels()[i];
-      var inp = document.createElement('input');
-      inp.type = 'number'; inp.min = '0'; inp.step = 'any'; inp.inputMode = 'decimal';
-      inp.className = k; inp.setAttribute('aria-label', span.textContent);
-      lab.appendChild(span); lab.appendChild(inp);
-      d.appendChild(lab);
-    });
-    var b = document.createElement('button');
-    b.type = 'button'; b.textContent = '×'; b.setAttribute('aria-label', T.remove);
-    b.addEventListener('click', function(){ d.remove(); if (!box.children.length) addRow(); calc(); });
-    d.appendChild(b);
-    box.appendChild(d);
-    d.addEventListener('input', calc);
-    return d;
-  }
-  function addRow(){ var d = row(); d.querySelector('.q').value = '1'; return d; }
-  function fmtKg(n){ return Math.round(n).toLocaleString('en-US'); }
-  function calc(){
-    var cbm = 0, kg = 0, bad = 0;
-    Array.prototype.forEach.call(box.children, function(r){
-      var q = num(r.querySelector('.q').value) || 1;
-      var l = num(r.querySelector('.l').value), w = num(r.querySelector('.w').value),
-          h = num(r.querySelector('.h').value), m = num(r.querySelector('.m').value);
-      if (l && w && h) cbm += q * l * w * h / 1000000;
-      kg += q * m;
-      if (m && !(l && w && h)) bad++;
-    });
-    if (cbm === 0 && kg === 0) { out.innerHTML = '<p class="verdict">' + T.empty + '</p>'; return; }
-    var pc = cbm / CAP_CBM, pk = kg / CAP_KG;
-    var fits = pc <= 1 && pk <= 1;
-    var need = Math.max(Math.ceil(pc - 1e-9), Math.ceil(pk - 1e-9), 1);
-    var html = '';
-    html += '<p>' + T.cbm + ': <strong>' + cbm.toFixed(2) + '</strong> CBM ' + T.of + ' ' + CAP_CBM + ' — ' + Math.round(pc * 100) + '%</p>';
-    html += '<p>' + T.kg + ': <strong>' + fmtKg(kg) + '</strong> kg ' + T.of + ' ' + fmtKg(CAP_KG) + ' — ' + Math.round(pk * 100) + '%</p>';
-    html += '<p class="verdict ' + (fits ? 'ok' : 'over') + '">' + (fits ? '✔ ' + T.ok : '✖ ' + T.over) + '</p>';
-    if (!fits) html += '<p>' + T.need + ': <strong>' + need + '</strong></p>';
-    html += '<p class="calc-note">' + (pc >= pk ? T.liftCbm : T.liftKg) + '</p>';
-    if (bad) html += '<p class="calc-note">' + T.bad + '</p>';
-    out.innerHTML = html;
-  }
-  add.addEventListener('click', function(){ addRow(); calc(); });
-  addRow();
-  calc();
-})();
+<script type="application/json" id="calc-labels">
+{
+  "invalid": "请在每一行填写正数（最多三位小数），数量须为正整数。",
+  "volume": "先达到体积上限。",
+  "weight": "先达到重量上限。",
+  "both": "体积与重量同时达到上限。",
+  "cbm": "总体积",
+  "kg": "总毛重",
+  "capacity": "单车最多件数（各行单独装，行号：件数）",
+  "minimum": "至少需要的车辆数（未考虑码放）",
+  "oversize": "单件已超过单车上限，请先单独核实装运方案。",
+  "ftl": "建议优先考虑 TIR 整车（FTL）。",
+  "ltl": "建议向其他服务商咨询 TIR 拼车（LTL）。本站仅可询整车价。",
+  "request": "请提供 TIR 整车 FTL 报价。始发仓：___ / 目的海关：___ / HS：___",
+  "copied": "已复制摘要。",
+  "manual": "请选中并复制下方摘要。"
+}
 </script>
+<script src="/js/calculator.js"></script>
 </body>
 </html>

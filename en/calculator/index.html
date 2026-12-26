@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <script>document.documentElement.classList.add('js');</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CBM calculator: does it fit one trailer? | chinairantrucks</title>
-<meta name="description" content="Enter length, width, height and weight per line. The tool sums CBM and gross weight and says whether the load fits one tilt trailer: 80 CBM and 22 t.">
+<title>China–Iran truck load calculator: LTL or FTL? | chinairantrucks</title>
+<meta name="description" content="Enter the packed dimensions and gross weight per piece or pallet. Check your load against 80 CBM and 22 tonnes per truck. Free, no login.">
 <link rel="canonical" href="https://chinairantrucks.com/en/calculator/">
 <link rel="alternate" hreflang="fa" href="https://chinairantrucks.com/calculator/">
 <link rel="alternate" hreflang="en" href="https://chinairantrucks.com/en/calculator/">
@@ -16,18 +16,18 @@
 <link rel="apple-touch-icon" href="../../apple-touch-180.png" sizes="180x180">
 <link rel="stylesheet" href="../../css/site.css">
 <meta property="og:type" content="website">
-<meta property="og:title" content="CBM calculator: does it fit one trailer? | chinairantrucks">
-<meta property="og:description" content="Enter length, width, height and weight per line. The tool sums CBM and gross weight and says whether the load fits one tilt trailer: 80 CBM and 22 t.">
+<meta property="og:title" content="China–Iran truck load calculator: LTL or FTL? | chinairantrucks">
+<meta property="og:description" content="Enter the packed dimensions and gross weight per piece or pallet. Check your load against 80 CBM and 22 tonnes per truck. Free, no login.">
 <meta property="og:url" content="https://chinairantrucks.com/en/calculator/">
 <meta property="og:site_name" content="chinairantrucks">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://chinairantrucks.com/og-v2.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="CBM calculator: does it fit one trailer? | chinairantrucks">
-<meta name="twitter:description" content="Enter length, width, height and weight per line. The tool sums CBM and gross weight and says whether the load fits one tilt trailer: 80 CBM and 22 t.">
+<meta name="twitter:title" content="China–Iran truck load calculator: LTL or FTL? | chinairantrucks">
+<meta name="twitter:description" content="Enter the packed dimensions and gross weight per piece or pallet. Check your load against 80 CBM and 22 tonnes per truck. Free, no login.">
 <meta name="twitter:image" content="https://chinairantrucks.com/og-v2.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","name":"CBM and weight calculator: does your load fit one trailer?","description":"Sum cubic metres and gross weight and check them against one tilt trailer: up to 80 CBM and 22 tonnes per trailer.","inLanguage":"en","url":"https://chinairantrucks.com/en/calculator/","isPartOf":{"@type":"WebSite","name":"chinairantrucks","url":"https://chinairantrucks.com/"}}
+{"@context":"https://schema.org","@type":"WebApplication","name":"China–Iran truck load calculator: LTL or FTL?","description":"Enter the packed dimensions and gross weight per piece or pallet. Check your load against 80 CBM and 22 tonnes per truck. Free, no login.","inLanguage":"en","url":"https://chinairantrucks.com/en/calculator/","isPartOf":{"@type":"WebSite","name":"chinairantrucks","url":"https://chinairantrucks.com/"},"applicationCategory":"BusinessApplication","operatingSystem":"Any","isAccessibleForFree":true}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"chinairantrucks","item":"https://chinairantrucks.com/en/"},{"@type":"ListItem","position":2,"name":"CBM and weight calculator","item":"https://chinairantrucks.com/en/calculator/"}]}
@@ -35,30 +35,10 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Is CBM the same as cubic metres?","acceptedAnswer":{"@type":"Answer","text":"Yes. One CBM is one cubic metre: a box 100 × 100 × 100 cm, or 1,000,000 cm³."}},{"@type":"Question","name":"Can I book part of a trailer?","acceptedAnswer":{"@type":"Answer","text":"No. This lane is FTL only — we do not consolidate cargo from several shippers, so a part-trailer booking is not offered here."}},{"@type":"Question","name":"Should a pallet be its own line?","acceptedAnswer":{"@type":"Answer","text":"A pallet is measured with the goods on it: outer dimensions and total height, pallet included."}},{"@type":"Question","name":"What if my cargo is heavy but small?","acceptedAnswer":{"@type":"Answer","text":"The 22-tonne limit is per trailer. Dense cargo reaches it before the volume limit, so the result may say two trailers for a load that looks small."}},{"@type":"Question","name":"Is the result a booking confirmation?","acceptedAnswer":{"@type":"Answer","text":"No. It is a planning check against the published trailer limit; final loading and the dispatcher's check happen at the warehouse."}}]}
 </script>
-<style>
-.calc { margin: 28px 0 8px; padding: 22px 20px; border: var(--rule); border-inline-start: var(--stub) solid var(--gold); background: #fffdf8; }
-.calc-head { display: grid; gap: 8px; grid-template-columns: repeat(6, minmax(0, 1fr)); font-size: 0.78rem; color: var(--muted); font-weight: 700; margin-bottom: 6px; }
-.calc-row { display: grid; gap: 8px; grid-template-columns: repeat(6, minmax(0, 1fr)); align-items: end; margin-bottom: 10px; }
-.calc-row label { display: grid; gap: 3px; font-size: 0.8rem; font-weight: 400; color: var(--muted); }
-.calc-row input { font: inherit; font-size: 0.95rem; color: var(--ink); background: var(--paper); border: 1px solid var(--navy); border-radius: var(--radius); padding: 7px 8px; width: 100%; }
-.calc-row button { font: inherit; font-size: 1.1rem; line-height: 1; color: var(--muted); background: transparent; border: 1px solid var(--line); border-radius: var(--radius); padding: 8px 0; cursor: pointer; }
-.calc-row button:hover { color: #8a2b1f; border-color: #8a2b1f; }
-.calc-out { margin-top: 14px; padding: 14px 16px; border: 1px solid var(--line); background: var(--paper); }
-.calc-out p { margin: 4px 0; }
-.calc-out .verdict { font-weight: 700; font-size: 1.05rem; }
-.calc-out .ok { color: #1f6b3a; }
-.calc-out .over { color: #8a2b1f; }
-.calc-note { font-size: 0.82rem; color: var(--muted); margin-top: 8px; }
-@media (min-width: 761px) {
-  .calc-row label > span { display: none; }
-}
-@media (max-width: 760px) {
-  .calc-head { display: none; }
-  .calc-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-</style>
+
 <script src="../../js/posthog.js"></script>
 <link rel="stylesheet" href="/redesign.css" />
+<link rel="stylesheet" href="/css/calculator.css">
 </head>
 <body class="en">
 <a class="skip" href="#main">Skip to content</a>
@@ -84,25 +64,42 @@
 <main id="main" class="post">
   <div class="wrap">
     <p class="post-kicker">Tool</p>
-    <h1>CBM and weight calculator: does your load fit one trailer?</h1>
-    <p>Two numbers decide whether a shipment is one trailer or two: volume and gross weight. Enter each line of cargo below, and the tool adds them up and checks both against the per-trailer limit we run on this corridor. Rates and transit days are not on this page.</p>
+    <h1>China–Iran truck load calculator: LTL or FTL?</h1>
+    <p>Enter the packed dimensions and gross weight per piece or pallet. Check your load against 80 CBM and 22 tonnes per truck. Free, no login.</p>
+    <div class="calc ph-no-capture ph-no-record">
+      <div class="calc-tools">
+        <span>Replace all lines with an example:</span>
+        <button type="button" data-preset="tiles">Ceramic tiles</button>
+        <button type="button" data-preset="parts">Heavy truck parts</button>
+      </div>
+      <template id="calc-row">
+        <div class="calc-row">
+            <label>Quantity<input dir="ltr" inputmode="numeric" maxlength="13" autocomplete="off"></label>
+            <label>Length (cm)<input dir="ltr" inputmode="decimal" maxlength="13" autocomplete="off"></label>
+            <label>Width (cm)<input dir="ltr" inputmode="decimal" maxlength="13" autocomplete="off"></label>
+            <label>Height (cm)<input dir="ltr" inputmode="decimal" maxlength="13" autocomplete="off"></label>
+            <label>Gross kg/unit<input dir="ltr" inputmode="decimal" maxlength="13" autocomplete="off"></label>
+            <button type="button" aria-label="Remove line">×</button>
+        </div>
+      </template>
+      <div id="calc-rows"></div>
+      <button type="button" id="calc-add">+ Add a line</button>
+      <div class="calc-out" id="calc-out" role="status" aria-atomic="true"></div>
+      <div id="calc-actions" class="calc-actions" hidden>
+        <a class="btn btn-gold ph-no-capture" id="calc-wa" rel="noopener noreferrer">FTL quote on WhatsApp</a>
+        <button type="button" class="btn btn-ghost" id="calc-copy">Copy summary</button>
+      </div>
+      <p role="status" id="calc-feedback"></p>
+      <textarea readonly hidden rows="5" id="calc-manual" aria-label="Copy summary"></textarea>
+      <p class="calc-note">We only offer FTL. Actual freight and transit time are confirmed by written quote. Shape, stacking and securing can reduce capacity.</p>
+      <p class="calc-note">Planning guide: below half of both limits, compare groupage elsewhere. Otherwise consider a dedicated truck. This is not a price threshold.</p>
+    </div>
     <ul class="post-facts" aria-label="Key facts">
       <li>Per trailer, currently: ≤80 CBM and ≤22 tonnes, both limits applying at once</li>
       <li>The trailer on this lane is a tilt / curtain-side unit, not a container</li>
       <li>FTL only: partial loads are not consolidated on this lane</li>
       <li>Over-length or over-width pieces are reviewed per shipment, outside this tool</li>
     </ul>
-    <div class="calc">
-      <div class="calc-head" aria-hidden="true">
-        <span>Qty</span><span>Length (cm)</span><span>Width (cm)</span><span>Height (cm)</span><span>Kg per unit</span><span></span>
-      </div>
-      <div id="calc-rows"></div>
-      <p><button type="button" class="btn btn-ghost" id="calc-add">Add a line</button></p>
-      <div class="calc-out" id="calc-out" role="status" aria-live="polite">
-        <p class="verdict">Enter dimensions to see the result.</p>
-      </div>
-      <p class="calc-note">This is a planning check against one trailer's limit, not a booking confirmation. Usable volume depends on shape and stacking.</p>
-    </div>
     <h2>How to measure a line</h2>
     <p>A few hundred cartons of the same size are one line. Measure one unit in centimetres, multiply length × width × height, divide by 1,000,000 to get CBM, then multiply by the quantity. Weigh one unit and multiply by the same quantity for gross weight. Goods on a pallet are measured with the pallet: its footprint and its full height are part of the unit.</p>
     <h2>What one trailer takes</h2>
@@ -151,72 +148,24 @@
 <script data-goatcounter="https://chinairantrucks.goatcounter.com/count"
         async src="../../js/count.js"></script>
 <script defer src="../../js/lang.js"></script>
-<script>
-(function(){
-  var CAP_CBM = 80, CAP_KG = 22000;
-  var box = document.getElementById('calc-rows');
-  var out = document.getElementById('calc-out');
-  var add = document.getElementById('calc-add');
-  var T = {
-    empty: 'Enter dimensions to see the result.',
-    cbm: 'Total volume', kg: 'Gross weight', of: 'of', 
-    ok: 'Fits one trailer.', over: 'Over one trailer.',
-    need: 'Trailers needed', liftCbm: 'The volume limit is what caps this load',
-    liftKg: 'The weight limit is what caps this load',
-    bad: 'A line has weight but no dimensions', remove: 'Remove line'
-  };
-  function num(v){ var x = parseFloat(String(v).replace(',', '.')); return isFinite(x) && x > 0 ? x : 0; }
-  function labels(){ return ['Qty','Length (cm)','Width (cm)','Height (cm)','Kg per unit']; }
-  function row(){
-    var d = document.createElement('div');
-    d.className = 'calc-row';
-    ['q','l','w','h','m'].forEach(function(k, i){
-      var lab = document.createElement('label');
-      var span = document.createElement('span');
-      span.textContent = labels()[i];
-      var inp = document.createElement('input');
-      inp.type = 'number'; inp.min = '0'; inp.step = 'any'; inp.inputMode = 'decimal';
-      inp.className = k; inp.setAttribute('aria-label', span.textContent);
-      lab.appendChild(span); lab.appendChild(inp);
-      d.appendChild(lab);
-    });
-    var b = document.createElement('button');
-    b.type = 'button'; b.textContent = '×'; b.setAttribute('aria-label', T.remove);
-    b.addEventListener('click', function(){ d.remove(); if (!box.children.length) addRow(); calc(); });
-    d.appendChild(b);
-    box.appendChild(d);
-    d.addEventListener('input', calc);
-    return d;
-  }
-  function addRow(){ var d = row(); d.querySelector('.q').value = '1'; return d; }
-  function fmt(n, d){ return d ? n.toFixed(d) : Math.round(n).toLocaleString('en-US'); }
-  function calc(){
-    var cbm = 0, kg = 0, bad = 0;
-    Array.prototype.forEach.call(box.children, function(r){
-      var q = num(r.querySelector('.q').value) || 1;
-      var l = num(r.querySelector('.l').value), w = num(r.querySelector('.w').value),
-          h = num(r.querySelector('.h').value), m = num(r.querySelector('.m').value);
-      if (l && w && h) cbm += q * l * w * h / 1000000;
-      kg += q * m;
-      if (m && !(l && w && h)) bad++;
-    });
-    if (cbm === 0 && kg === 0) { out.innerHTML = '<p class="verdict">' + T.empty + '</p>'; return; }
-    var pc = cbm / CAP_CBM, pk = kg / CAP_KG;
-    var fits = pc <= 1 && pk <= 1;
-    var need = Math.max(Math.ceil(pc - 1e-9), Math.ceil(pk - 1e-9), 1);
-    var html = '';
-    html += '<p>' + T.cbm + ': <strong>' + fmt(cbm, 2) + '</strong> CBM ' + T.of + ' ' + CAP_CBM + ' — ' + Math.round(pc * 100) + '%</p>';
-    html += '<p>' + T.kg + ': <strong>' + fmt(kg) + '</strong> kg ' + T.of + ' ' + fmt(CAP_KG) + ' — ' + Math.round(pk * 100) + '%</p>';
-    html += '<p class="verdict ' + (fits ? 'ok' : 'over') + '">' + (fits ? '✔ ' + T.ok : '✖ ' + T.over) + '</p>';
-    if (!fits) html += '<p>' + T.need + ': <strong>' + need + '</strong></p>';
-    html += '<p class="calc-note">' + (pc >= pk ? T.liftCbm : T.liftKg) + '</p>';
-    if (bad) html += '<p class="calc-note">' + T.bad + '</p>';
-    out.innerHTML = html;
-  }
-  add.addEventListener('click', function(){ addRow(); calc(); });
-  addRow();
-  calc();
-})();
+<script type="application/json" id="calc-labels">
+{
+  "invalid": "Complete every line with positive numbers (up to 3 decimal places). Use whole quantities.",
+  "volume": "Volume is the limiting factor.",
+  "weight": "Weight is the limiting factor.",
+  "both": "Both limits apply equally.",
+  "cbm": "Volume",
+  "kg": "Gross weight",
+  "capacity": "Max units per truck (each line alone, line: units)",
+  "minimum": "Minimum trucks before layout checks",
+  "oversize": "One unit exceeds a truck limit. Ask for a separate assessment before booking.",
+  "ftl": "Consider TIR FTL (dedicated truck).",
+  "ltl": "Compare TIR LTL (groupage) with another provider. Here you can request FTL only.",
+  "request": "Please quote TIR FTL. Origin hub: ___ / Destination customs: ___ / HS: ___",
+  "copied": "Summary copied.",
+  "manual": "Select and copy the summary below."
+}
 </script>
+<script src="/js/calculator.js"></script>
 </body>
 </html>
