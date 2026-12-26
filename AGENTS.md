@@ -302,3 +302,9 @@ BeautifulSoup diff of `git show main:<file>` vs the working tree, on: sorted `<a
 - **Site-wide FAQ reorganization** — requested 2026-09-13, not yet scoped beyond the dedup pass above. Still open: whether to pull more FAQ content from the operator's Word doc (its §10 "询单 FAQ 模板" section — route/transit parts conflict with canon and would need the same non-conflicting-only filter as the vehicle-carrier-loading article), and whether to restructure the FAQ component visually (ties into v3 Stage 3/4). Ask before starting.
 - **Reddit as a traffic channel** — researched 2026-09-13, not pursued. Findings: nearly all "China + Iran" content on Reddit is geopolitics/sanctions news, not practical shipping questions; no dedicated Iran-trade subreddit exists; the closest industry subs (`r/freightforwarding`) explicitly ban self-promotion and cross-posting in their rules. Conclusion: low yield for this niche given the sanctions-sensitivity of the actual buyer demographic — don't invest here without a new reason to revisit.
 - **Distribution automation already in place, no action needed:** `.github/workflows/indexnow.yml` (see §9) auto-submits changed URLs to Bing/Yandex/Seznam/Naver/Yep on every push to `main`. Google has no equivalent push API for general content — it re-crawls `sitemap.xml` (declared in `robots.txt`) on its own schedule; use Search Console's manual "Request Indexing" for anything that needs to be seen by Google sooner.
+
+## 13. 跨站规则（三站体系）
+
+本站是主站（chinairantrucks.com）。cargoirantruck.com（KarmaKong/cargo）只保留独有目的地、线路与转化内容；khorgosirantruck.com（KarmaKong/khorgos）只做 Khorgos—哈萨克斯坦走廊专题。
+
+三站不复制同一篇文章。跨站复用内容：复制页 `noindex,follow` 且 canonical 指向主站对应页；原创内容 self-canonical。新增内容先确认归属站点，属于主站的不发到 Cargo / Khorgos。
