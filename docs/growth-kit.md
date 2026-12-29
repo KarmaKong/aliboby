@@ -1,6 +1,6 @@
 # 站外增长工具包 — LinkedIn + B2B 黄页 + 实体信号
 
-> 目的：给 `chinairantrucks.com` 在全网建立一致的"真实实体"信号，加速搜索引擎与 AI（ChatGPT/Claude/Gemini）把域名和"中伊 TIR 卡航"强关联。
+> 目的：给 `chinairantrucks.com` 在全网建立一致的"真实实体"信号，加速搜索引擎与 AI（ChatGPT/Claude/Gemini）把域名和"中伊公路卡航"强关联。
 > 这些**由人执行**（注册账号、填表、发帖都要在你名义下做，我不能代做）。本文备好所有可直接粘贴的材料。
 
 ---
@@ -13,7 +13,7 @@
 | **成立年份** | 用于 LinkedIn / Crunchbase | ⬜ |
 | **团队规模** | 区间即可（1-10 / 11-50…） | ⬜ |
 | **营业执照 / 统一社会信用代码** | 部分黄页要，不公开也行 | ⬜ |
-| **TIR 经营资质编号 / IRU 会员号** | 有就填，是强信任信号 | ⬜ |
+| **国际道路运输经营资质编号** | 有就填，是强信任信号 | ⬜ |
 | **一个可运营公司页的个人 LinkedIn 账号** | LinkedIn 公司页必须挂在个人号下 | ⬜ |
 | **3-5 张带 EXIF 的真实照片** | 车队、装车、口岸、仓库。用于 LinkedIn 和黄页相册 | ⬜ |
 | **1 票脱敏的历史运单记录** | 品名+方数+实际耗时+入库凭证（打码）。用于第一篇案例文章 | ⬜ |
@@ -71,7 +71,7 @@ Website:            https://chinairantrucks.com
 Primary phone:      +86 132 3740 1856   (WhatsApp)
 Email:              sales@chinairantrucks.com
 Also on:            Telegram https://t.me/chinairantrucks
-Category:           International road freight forwarding / Cross-border TIR trucking
+Category:           International road freight forwarding / Cross-border road trucking
 Origin countries:   China
 Destination:        Iran (via Kazakhstan & Turkmenistan)
 Service area:       China → Iran overland corridor (Khorgos – Kazakhstan – Turkmenistan – Sarakhs – Tehran)
@@ -81,24 +81,24 @@ Company size:       << 你提供 >>
 ```
 
 ### 一句话简介（tagline，各语言 ≤ 60 字符）
-- EN: `China–Iran TIR road freight — Wuqia to Tehran Customs in 21–23 days`
-- ZH: `中国到伊朗 TIR 卡航干线 · 自乌恰口岸起算 21–23 天到德黑兰海关`
+- EN: `China–Iran road freight — Wuqia to Tehran Customs in 21–23 days`
+- ZH: `中国到伊朗公路卡航干线 · 自乌恰口岸起算 21–23 天到德黑兰海关`
 - FA: `ترانزیت تیر چین به ایران — از مرز ووچیا ۲۱ تا ۲۳ روز تا گمرک تهران`
 
 ### 短简介（~160 字符，用于黄页 meta / 目录卡片）
-- EN: `First-hand cross-border TIR road-freight carrier from China consolidation hubs (Yiwu, Shenzhen, Guangzhou) to Tehran West Customs via the Wuqia and Khorgos lines. Currently 21–23 days from the Wuqia crossing, CPT/DAP, weekly departures. Lithium batteries, OOG machinery, full-truckload only.`
-- ZH: `一手中伊跨境 TIR 卡航庄家。义乌 / 深圳 / 广州集货，走乌恰线或霍尔果斯线，自乌恰口岸起算 21–23 天到德黑兰西关海关。CPT/DAP，每周二五发车。承运锂电、超限大件，只接整车（不接拼箱）。`
+- EN: `First-hand cross-border road-freight carrier from China consolidation hubs (Yiwu, Shenzhen, Guangzhou) to Tehran West Customs via the Wuqia and Khorgos lines. Currently 21–23 days from the Wuqia crossing, CPT/DAP, weekly departures. Lithium batteries, OOG machinery, full-truckload only.`
+- ZH: `一手中伊跨境公路卡航庄家。义乌 / 深圳 / 广州集货，走乌恰线或霍尔果斯线，自乌恰口岸起算 21–23 天到德黑兰西关海关。CPT/DAP，每周二五发车。承运锂电、超限大件，只接整车（不接拼箱）。`
 - FA: `حمل‌کنندهٔ دست‌اول ترانزیت تیر از انبارهای چین (ایوو، شنژن، گوانگژو) به گمرک غرب تهران از خطوط ووچیا و خورگوس. از مرز ووچیا ۲۱ تا ۲۳ روز، CPT/DAP، حرکت هفتگی. باتری لیتیومی، بار فوق‌سنگین، فقط دربست.`
 
 ### 长简介（~600 字符，用于 LinkedIn About / Crunchbase / Kompass 详情）
 - EN:
 ```
-chinairantrucks operates scheduled cross-border TIR road-freight convoys connecting industrial
+chinairantrucks operates scheduled cross-border road-freight convoys connecting industrial
 consolidation hubs in China — Yiwu (Suxi), Shenzhen (Pinghu), Guangzhou (Baiyun), Shanghai — directly
 to the bonded customs yards of Tehran: Tehran West Customs (Gomrok Gharb), Shahriyar Customs and
 Aprin Dry Port.
 
-Trailers are sealed at the exit gateway under a TIR carnet, which keeps unsealings and transloads to a
+Trailers are sealed at the exit gateway under a customs seal, which keeps unsealings and transloads to a
 minimum — a direct truck is transloaded once, at Bukhara — before entering Iran at Sarakhs. Transit is
 currently 21–23 days from the Wuqia crossing to the bonded warehouse (plus a domestic leg within about
 7 days), on CPT / DAP terms — the consignee's licensed broker clears
@@ -107,7 +107,7 @@ the cargo in Iran's ASYCUDA system against the warehouse entry receipt (Ghabz-e 
 Core services: general full-truckload (FTL) cargo, Class 9 lithium batteries
 (UN 3480 / 3481), solar and BESS equipment, out-of-gauge machinery on step-frame low-beds, and
 chemical materials with a valid MSDS. Fleet of 45+ owned and contracted 480–540 HP curtainsider tractor-trailers, Beidou-3 + GPS telematics, electronic door seals, and CMR transit insurance up to
-USD 250,000 per trailer. Registered TIR international road-transport operator with dispatch teams
+USD 250,000 per trailer. International road-transport operator with dispatch teams
 stationed at the exit gateway and in Tehran. On the Central Asia legs the tractor and driver may be a
 vetted partner carrier registered in the transit country.
 
@@ -118,7 +118,7 @@ WhatsApp +86 132 3740 1856.
 
 ### specialties / 关键词标签（LinkedIn "Specialties"，黄页"经营范围"）
 ```
-China Iran freight forwarding · TIR trucking · cross-border road freight · Khorgos corridor ·
+China Iran freight forwarding · road trucking · cross-border road freight · Khorgos corridor ·
 Tehran West Customs · Gomrok Gharb · overland transport to Iran · lithium battery logistics ·
 UN3480 UN3481 · out-of-gauge cargo · full truckload (FTL) · Central Asia transit ·
 Kazakhstan Turkmenistan transit · CPT DAP customs delivery · 中伊卡航 · 霍尔果斯口岸 ·
@@ -179,7 +179,7 @@ Kazakhstan Turkmenistan transit · CPT DAP customs delivery · 中伊卡航 · �
 | Industry | `Truck Transportation` 或 `Freight and Package Transportation` |
 | Company size | << 你提供 >> |
 | Company type | `Privately Held` |
-| Tagline | `China–Iran TIR road freight — Wuqia to Tehran Customs in 21–23 days` |
+| Tagline | `China–Iran road freight — Wuqia to Tehran Customs in 21–23 days` |
 | Logo | `brand/lockup.png`（正方形版另裁，300×300 起） |
 
 ### 3.2 About（粘贴 EN 长简介，第 1 节）
@@ -190,16 +190,16 @@ Kazakhstan Turkmenistan transit · CPT DAP customs delivery · 中伊卡航 · �
 
 **Post 1 — 定位**
 ```
-We run one thing: sealed TIR trailers from China to Tehran Customs.
+We run one thing: customs-sealed trailers from China to Tehran Customs.
 
-Consolidation at Yiwu, Shenzhen and Guangzhou → out through the Wuqia or Khorgos line under a TIR
+Consolidation at Yiwu, Shenzhen and Guangzhou → out through the Wuqia or Khorgos line under a customs seal
 carnet → across Central Asia with one transload at Bukhara → into the bonded warehouse at
 Tehran West Customs, currently 21–23 days from the Wuqia crossing.
 
 Hub-to-customs, not door-to-door. Your broker clears in ASYCUDA against the Ghabz-e Anbar.
 
 Quote: sales@chinairantrucks.com
-#ChinaIranTrade #TIRtransport #FreightForwarding
+#ChinaIranTrade #CrossBorderTrucking #FreightForwarding
 ```
 
 **Post 2 — 班期**
@@ -215,12 +215,12 @@ Send origin hub + destination customs + HS code / weight / volume for a rate.
 ```
 The route, leg by leg (the two legs are quoted separately, never added):
 - Domestic: origin consolidation → the exit gateway, typically within about 7 days
-- Exit gateway: China export clearance, TIR seal + electronic lock — the transit count starts here
+- Exit gateway: China export clearance, customs seal + electronic lock — the transit count starts here
 - Wuqia line: Kyrgyzstan (0.4% transit tax), then Uzbekistan; a direct truck is transloaded once, at Bukhara
 - Turkmenistan (Farap–Mary), then entry at Sarakhs: ASYCUDA record, bonded transit permit
 - Tehran West Customs bonded warehouse, Ghabz-e Anbar issued — currently 21–23 days from the Wuqia crossing (direct truck)
 
-#SupplyChain #TIR #CentralAsia
+#SupplyChain #RoadFreight #CentralAsia
 ```
 
 **Post 4 — 锂电能力**
@@ -235,7 +235,7 @@ Requirement: a full 16-section MSDS and UN packaging documents, stated up front.
 **Post 5 — 对比海运**
 ```
 Road vs sea to Iran, plainly:
-Road (TIR): currently 21–23 days from the Wuqia crossing to the Tehran customs bonded warehouse, one transload at Bukhara.
+Road: currently 21–23 days from the Wuqia crossing to the Tehran customs bonded warehouse, one transload at Bukhara.
 Sea (Bandar Abbas): 35–55 days to the container yard, then a separate inland leg.
 
 For batteries, chemicals and out-of-gauge, road is usually the only workable mode.
@@ -244,7 +244,7 @@ For batteries, chemicals and out-of-gauge, road is usually the only workable mod
 
 **Post 6 — 口岸实拍**（配霍尔果斯照片）
 ```
-Khorgos. Where the trailer is sealed under the carnet — which means fewer unsealings on the way, not none.
+Khorgos. Where the trailer is sealed under a customs seal — which means fewer unsealings on the way, not none.
 [caption the photo: date, direction, what's on the truck — no faces / plates if sensitive]
 #Khorgos #BorderCrossing #Xinjiang
 ```
@@ -283,13 +283,13 @@ AND (Iran OR Tehran OR "تهران") AND (China OR "import from China")
 ```
 找**迪拜转口 / 货代同行**（转询盘来源）：
 ```
-("freight forwarder" OR "logistics") AND (Dubai OR "Jebel Ali") AND (Iran OR "TIR")
+("freight forwarder" OR "logistics") AND (Dubai OR "Jebel Ali") AND (Iran OR "road freight")
 ```
 每周加 15–20 个精准联系人，附一句话（不群发模板腔）：提到共同的走廊/口岸即可。
 
 ### 3.5 节奏与 hashtag 池
 - 频率：每周 3 帖，持续。断更比不发更伤。
-- 轮换 hashtag（每帖 3 个）：`#ChinaIranTrade #TIRtransport #FreightForwarding #CrossBorderTrucking #Logistics #SupplyChain #Khorgos #Tehran #CentralAsia #DangerousGoods #LithiumBattery #OceanFreight #Incoterms #CustomsClearance`
+- 轮换 hashtag（每帖 3 个）：`#ChinaIranTrade #CrossBorderTrucking #FreightForwarding #CrossBorderTrucking #Logistics #SupplyChain #Khorgos #Tehran #CentralAsia #DangerousGoods #LithiumBattery #OceanFreight #Incoterms #CustomsClearance`
 
 ---
 
@@ -302,7 +302,7 @@ AND (Iran OR Tehran OR "تهران") AND (China OR "import from China")
 `t.me/chinairantrucks` 已经是一个**频道**（不是个人号），但只有 2 个订阅者，且简介正在公开发布**已废止的旧 canon**：
 
 ```
-حمل جاده‌ای مستقیم چین→ایران زیر پلمپ TIR. ... گمرک غرب تهران، ۱۴–۱۸ روز، CPT/DAP. ...
+حمل جاده‌ای مستقیم چین→ایران زیر پلمپ گمرکی. ... گمرک غرب تهران، ۱۴–۱۸ روز، CPT/DAP. ...
 ```
 
 两个问题：`۱۴–۱۸ روز` 是 `AGENTS.md` §3 明确标为 stale 的数字；`مستقیم ... زیر پلمپ` 的连用贴近 §3.2 禁止的"全程封签 / 无换装"框架。这个频道被首页询价条和 Organization JSON-LD 的 `sameAs` 直接引用，**伊朗买家点过去第一眼看到的就是它**。站内口径修得再干净，这里不改等于白做。
@@ -310,7 +310,7 @@ AND (Iran OR Tehran OR "تهران") AND (China OR "import from China")
 **替换文本**（Telegram 频道简介上限 255 字符，以下约 200）：
 
 ```
-حمل جاده‌ای چین→ایران زیر پلمپ TIR. ایوو/شنژن/گوانگژو تا گمرک غرب تهران و مشهد. از مرز ووچیا فعلاً ۲۱ تا ۲۳ روز تا تهران، یک تعویض بار در بخارا. CPT/DAP. فقط دربست، بدون خرده‌بار. 🌐 chinairantrucks.com
+حمل جاده‌ای چین→ایران زیر پلمپ گمرکی. ایوو/شنژن/گوانگژو تا گمرک غرب تهران و مشهد. از مرز ووچیا فعلاً ۲۱ تا ۲۳ روز تا تهران، یک تعویض بار در بخارا. CPT/DAP. فقط دربست، بدون خرده‌بار. 🌐 chinairantrucks.com
 ```
 
 这一步**只能你在 Telegram 里改**，我改不了。

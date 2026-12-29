@@ -1,6 +1,6 @@
 ---
 name: chinairantrucks
-description: China–Iran TIR full-truck-load freight, presented as a working route manifest.
+description: China–Iran full-truck-load freight, presented as a working route manifest.
 colors:
   ink:
     value: "#0b2028"
