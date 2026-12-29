@@ -16,7 +16,7 @@ Chinese exporters, Iranian importers and their freight or customs representative
 
 ## Product Purpose
 
-Explain the China–Iran TIR road-freight service in Chinese, English and Persian, establish operational credibility, and turn qualified FTL enquiries into WhatsApp, Telegram or email conversations.
+Explain the China–Iran road-freight service in Chinese, English and Persian, establish operational credibility, and turn qualified FTL enquiries into WhatsApp, Telegram or email conversations.
 
 ## Positioning
 

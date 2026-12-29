@@ -24,7 +24,7 @@
       return;
     }
     var lines = [
-      "China–Iran TIR quote request",
+      "China–Iran FTL quote request",
       "",
       "Origin hub: " + hub,
       "Destination customs: " + dest,
